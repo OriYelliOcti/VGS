@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:56:52+00:00",
+  "generatedAt": "2026-12-02T16:26:45+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -189,7 +189,16 @@
       ]
     },
     "ferrari": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1570840761136844823",
+          "name": "Luke",
+          "display": "Luke | CEO | 🇬🇧",
+          "number": "",
+          "flag": "🇬🇧",
+          "flagCode": "gb"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],

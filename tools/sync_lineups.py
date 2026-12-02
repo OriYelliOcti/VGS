@@ -45,11 +45,18 @@ NUMBER = re.compile(r"#\s*(\d{1,3})")
 
 
 def token():
-    for line in open(ENV_FILE, encoding="utf-8"):
-        line = line.strip()
-        if line.startswith("DISCORD_TOKEN=") and not line.startswith("#"):
-            return line.split("=", 1)[1].strip().strip('"').strip("'")
-    raise SystemExit("no DISCORD_TOKEN in vgs-bot/.env")
+    value = os.environ.get("DISCORD_TOKEN", "").strip()
+    if value:
+        return value
+    try:
+        with open(ENV_FILE, encoding="utf-8") as fh:
+            for line in fh:
+                line = line.strip()
+                if line.startswith("DISCORD_TOKEN=") and not line.startswith("#"):
+                    return line.split("=", 1)[1].strip().strip('"').strip("'")
+    except FileNotFoundError:
+        pass
+    raise SystemExit("DISCORD_TOKEN is not set (GitHub Actions secret or vgs-bot/.env)")
 
 
 def get(path):
@@ -57,8 +64,12 @@ def get(path):
         API + path,
         headers={"Authorization": f"Bot {token()}", "User-Agent": UA},
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return json.loads(response.read())
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return json.loads(response.read())
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", "replace")[:300]
+        raise SystemExit(f"Discord API {exc.code} for {path}: {detail}") from exc
 
 
 def person(member):
@@ -134,10 +145,21 @@ def main():
         filled = sum(len(value) for value in roster.values())
         print(f'{team["name"]:<32} {filled:>2} seats')
 
+    unchanged = False
+    try:
+        with open(OUT_FILE, encoding="utf-8") as fh:
+            previous = json.load(fh)
+        unchanged = previous.get("teams") == out["teams"]
+        if unchanged:
+            out["generatedAt"] = previous.get("generatedAt", out["generatedAt"])
+    except (OSError, json.JSONDecodeError):
+        pass
+
     with open(OUT_FILE, "w", encoding="utf-8") as fh:
         json.dump(out, fh, indent=2, ensure_ascii=False)
         fh.write("\n")
     print("roles:", len(roles), "members:", len(people))
+    print("roster:", "unchanged" if unchanged else "updated")
     print("wrote", OUT_FILE)
 
 

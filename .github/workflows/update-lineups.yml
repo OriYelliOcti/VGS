@@ -1,0 +1,76 @@
+name: Update VGS lineups
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync lineups from Discord
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+        run: |
+          if [ -z "${DISCORD_TOKEN:-}" ]; then
+            if [ "${{ github.event_name }}" = "push" ]; then
+              echo "::warning::DISCORD_TOKEN is not set; deploying the current lineups."
+              exit 0
+            fi
+            echo "::error::DISCORD_TOKEN is not set. Add it under Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          python tools/sync_lineups.py
+
+      - name: Commit changed lineups
+        run: |
+          if git diff --quiet -- data/lineups.json; then
+            echo "No lineup changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/lineups.json
+          git commit -m "Update VGS lineups from Discord"
+          git push
+
+      - name: Prepare site artifact
+        run: |
+          mkdir -p _site
+          cp -R index.html grid.html calendar.html standings.html join.html .nojekyll assets data _site/
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
