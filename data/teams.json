@@ -1,0 +1,28 @@
+{
+  "_note": "Team identity only. Rosters come from Discord roles in lineups.json.",
+  "teams": [
+    { "key": "mclaren", "name": "Mastercard McLaren", "short": "MCL", "division": "F1", "color": "#ff8000", "roleId": "1483387958512980081" },
+    { "key": "mercedes", "name": "Mercedes-AMG PETRONAS", "short": "MER", "division": "F1", "color": "#27f4d2", "roleId": "1513885758522396672" },
+    { "key": "red_bull", "name": "Oracle Red Bull Racing", "short": "RBR", "division": "F1", "color": "#3671c6", "roleId": "1483387423651139717" },
+    { "key": "ferrari", "name": "Scuderia Ferrari HP", "short": "FER", "division": "F1", "color": "#e8002d", "roleId": "1483387688940736625" },
+    { "key": "williams", "name": "Atlassian Williams", "short": "WIL", "division": "F1", "color": "#1868db", "roleId": "1483387826505519247" },
+    { "key": "racing_bulls", "name": "Visa Cash App Racing Bulls", "short": "VCB", "division": "F1", "color": "#6692ff", "roleId": "1483388199660159066" },
+    { "key": "audi", "name": "Revolut Audi", "short": "AUD", "division": "F1", "color": "#ff2d00", "roleId": "1483387909569642598" },
+    { "key": "haas", "name": "Toyota Gazoo Racing Haas", "short": "HAA", "division": "F1", "color": "#dee1e2", "roleId": "1483388107540926517" },
+    { "key": "aston_martin", "name": "Aston Martin Aramco", "short": "AMR", "division": "F1", "color": "#229971", "roleId": "1552936747896283177" },
+    { "key": "alpine", "name": "BWT Alpine", "short": "ALP", "division": "F1", "color": "#00a1e8", "roleId": "1483387621492133988" },
+    { "key": "cadillac", "name": "Cadillac", "short": "CAD", "division": "F1", "color": "#aaaaad", "roleId": "1554183327693545602" },
+
+    { "key": "prema", "name": "Prema Racing", "short": "PRE", "division": "F2", "color": "#e8002d", "roleId": "1562759792139964496" },
+    { "key": "campos", "name": "Campos Racing", "short": "CAM", "division": "F2", "color": "#62646b", "roleId": "1562503778861846629" },
+    { "key": "mp", "name": "MP Motorsports", "short": "MPM", "division": "F2", "color": "#cc832b", "roleId": "1562681344310517891" },
+    { "key": "invicta", "name": "Invicta Racing", "short": "INV", "division": "F2", "color": "#e7ee10", "roleId": "1562681478113001574" },
+    { "key": "trident", "name": "Trident Racing", "short": "TRI", "division": "F2", "color": "#1868db", "roleId": "1562504757220741210" },
+    { "key": "art", "name": "ART Grand Prix", "short": "ART", "division": "F2", "color": "#5a0909", "roleId": "1562681574913343648" },
+    { "key": "aix", "name": "AIX Racing", "short": "AIX", "division": "F2", "color": "#08e90c", "roleId": "1562504948111904890" },
+    { "key": "hitech", "name": "Hitech GP", "short": "HIT", "division": "F2", "color": "#aaaaad", "roleId": "1562680465972793424" },
+    { "key": "dams", "name": "DAMS Lucas Oil", "short": "DAM", "division": "F2", "color": "#00a1e8", "roleId": "1562680735884910602" },
+    { "key": "var", "name": "Van Amersfoort Racing", "short": "VAR", "division": "F2", "color": "#b66d14", "roleId": "1562681043406950471" },
+    { "key": "rodin", "name": "Rodin Motorsports", "short": "ROD", "division": "F2", "color": "#927a1b", "roleId": "1562681172218351719" }
+  ]
+}

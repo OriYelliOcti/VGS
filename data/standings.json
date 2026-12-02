@@ -1,0 +1,248 @@
+{
+  "after": "Round 2 · Canadian Grand Prix",
+  "date": "2026-11-08",
+  "note": "Official Season 4 table before the game change. Fastest lap for Canada was not awarded; Nathan was removed from the championship and Tommy took over #67, with Audi keeping the points.",
+  "drivers": [
+    {
+      "pos": 1,
+      "name": "Sckibles",
+      "number": "20",
+      "team": "williams",
+      "points": 43,
+      "flagCode": "gb"
+    },
+    {
+      "pos": 2,
+      "name": "Bence",
+      "number": "5",
+      "team": "williams",
+      "points": 40,
+      "flagCode": "hu"
+    },
+    {
+      "pos": 3,
+      "name": "RMA",
+      "number": "23",
+      "team": "racing_bulls",
+      "points": 18,
+      "flagCode": "es"
+    },
+    {
+      "pos": 4,
+      "name": "Ayinz",
+      "number": "18",
+      "team": "red_bull",
+      "points": 16,
+      "flagCode": "gb"
+    },
+    {
+      "pos": 5,
+      "name": "Gui",
+      "number": "29",
+      "team": "mercedes",
+      "points": 13,
+      "flagCode": "br"
+    },
+    {
+      "pos": 6,
+      "name": "Kanzure",
+      "number": "33",
+      "team": "red_bull",
+      "points": 12,
+      "flagCode": "in"
+    },
+    {
+      "pos": 7,
+      "name": "Skelly",
+      "number": "99",
+      "team": "aston_martin",
+      "points": 10,
+      "flagCode": "kr"
+    },
+    {
+      "pos": 8,
+      "name": "Nami",
+      "number": "3",
+      "team": "red_bull",
+      "points": 8,
+      "flagCode": "in"
+    },
+    {
+      "pos": 9,
+      "name": "Kimi",
+      "number": "16",
+      "team": "ferrari",
+      "points": 1,
+      "flagCode": "hk"
+    },
+    {
+      "pos": 10,
+      "name": "Hakeman",
+      "number": "19",
+      "team": "red_bull",
+      "points": 0,
+      "flagCode": "in"
+    },
+    {
+      "pos": 11,
+      "name": "El Krazy",
+      "number": "14",
+      "team": "mclaren",
+      "points": 0,
+      "flagCode": "gb"
+    },
+    {
+      "pos": 12,
+      "name": "Cloud",
+      "number": "9",
+      "team": "mercedes",
+      "points": 0,
+      "flagCode": "my"
+    },
+    {
+      "pos": 13,
+      "name": "Blox",
+      "number": "15",
+      "team": "ferrari",
+      "points": 0,
+      "flagCode": "id"
+    },
+    {
+      "pos": 14,
+      "name": "Chico",
+      "number": "44",
+      "team": "mercedes",
+      "points": 0,
+      "flagCode": "in"
+    },
+    {
+      "pos": 15,
+      "name": "Emma",
+      "number": "27",
+      "team": "aston_martin",
+      "points": 0,
+      "flagCode": "in"
+    },
+    {
+      "pos": 16,
+      "name": "Gettingoe",
+      "number": "10",
+      "team": "mclaren",
+      "points": 0,
+      "flagCode": "in"
+    },
+    {
+      "pos": 17,
+      "name": "Haroon",
+      "number": "21",
+      "team": "alpine",
+      "points": 0,
+      "flagCode": "pk"
+    },
+    {
+      "pos": 18,
+      "name": "Illia",
+      "number": "25",
+      "team": "audi",
+      "points": 0,
+      "flagCode": "ua"
+    },
+    {
+      "pos": 19,
+      "name": "Jeffz",
+      "number": "69",
+      "team": "cadillac",
+      "points": 0,
+      "flagCode": "gb"
+    },
+    {
+      "pos": 20,
+      "name": "Leo",
+      "number": "13",
+      "team": "haas",
+      "points": 0,
+      "flagCode": "pl"
+    },
+    {
+      "pos": 21,
+      "name": "Ryu",
+      "number": "36",
+      "team": "aston_martin",
+      "points": 0,
+      "flagCode": "in"
+    },
+    {
+      "pos": 22,
+      "name": "Tommy",
+      "number": "67",
+      "team": "alpine",
+      "points": 0,
+      "flagCode": "pk"
+    },
+    {
+      "pos": 23,
+      "name": "Wibz",
+      "number": "41",
+      "team": "audi",
+      "points": 0,
+      "flagCode": "sk"
+    }
+  ],
+  "constructors": [
+    {
+      "pos": 1,
+      "team": "williams",
+      "points": 84
+    },
+    {
+      "pos": 2,
+      "team": "red_bull",
+      "points": 36
+    },
+    {
+      "pos": 3,
+      "team": "racing_bulls",
+      "points": 18
+    },
+    {
+      "pos": 4,
+      "team": "mercedes",
+      "points": 13
+    },
+    {
+      "pos": 5,
+      "team": "aston_martin",
+      "points": 10
+    },
+    {
+      "pos": 6,
+      "team": "ferrari",
+      "points": 1
+    },
+    {
+      "pos": 7,
+      "team": "audi",
+      "points": 0
+    },
+    {
+      "pos": 8,
+      "team": "mclaren",
+      "points": 0
+    },
+    {
+      "pos": 9,
+      "team": "alpine",
+      "points": 0
+    },
+    {
+      "pos": 10,
+      "team": "cadillac",
+      "points": 0
+    },
+    {
+      "pos": 11,
+      "team": "haas",
+      "points": 0
+    }
+  ]
+}

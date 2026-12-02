@@ -1,0 +1,24 @@
+{
+  "_note": "Only Round 1 was published as a full finishing order. Round 2 has an official standings table but no complete result post.",
+  "rounds": [
+    {
+      "round": 1,
+      "name": "Austrian Grand Prix",
+      "rows": [
+        { "pos": 1, "driver": "Sckibles", "team": "williams" },
+        { "pos": 2, "driver": "RMA", "team": "racing_bulls" },
+        { "pos": 3, "driver": "Bence", "team": "williams" },
+        { "pos": 4, "driver": "Gui", "team": "mercedes" },
+        { "pos": 5, "driver": "Skelly", "team": "aston_martin" },
+        { "pos": 6, "driver": "Nami", "team": "red_bull" },
+        { "status": "DNF", "driver": "Hakeman", "team": "red_bull" },
+        { "status": "DNF", "driver": "Kanzure", "team": "red_bull" },
+        { "status": "DSQ", "driver": "Cloud", "team": "mercedes" },
+        { "status": "DNF", "driver": "El Krazy", "team": "mclaren" },
+        { "status": "DNS", "driver": "Kimi", "team": "ferrari" }
+      ],
+      "fastestLap": "Gui",
+      "pole": "Kimi"
+    }
+  ]
+}

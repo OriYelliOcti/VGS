@@ -1,0 +1,39 @@
+{
+  "season": "Season 4",
+  "status": "Season break",
+  "note": "Round 3 and the rest of the calendar will be announced in Discord.",
+  "rounds": [
+    {
+      "round": 1,
+      "name": "Austrian Grand Prix",
+      "country": "Austria",
+      "circuit": "Red Bull Ring",
+      "date": "2026-11-01",
+      "displayDate": "1 November 2026",
+      "status": "completed",
+      "winner": "Sckibles",
+      "winningTeam": "williams",
+      "laps": 30,
+      "weather": "Sunny",
+      "detail": "1 stop · 1 respawn · 30 laps",
+      "poster": "assets/races/austria.jpg",
+      "flagCode": "at"
+    },
+    {
+      "round": 2,
+      "name": "Canadian Grand Prix",
+      "country": "Canada",
+      "circuit": "Circuit Gilles-Villeneuve",
+      "date": "2026-11-08",
+      "displayDate": "8 November 2026",
+      "status": "completed",
+      "winner": "Bence",
+      "winningTeam": "williams",
+      "laps": 28,
+      "weather": "Heavy rain → dry",
+      "detail": "1 stop · 1 respawn · 28 laps",
+      "poster": "assets/races/canada.jpg",
+      "flagCode": "ca"
+    }
+  ]
+}

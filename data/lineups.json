@@ -1,0 +1,614 @@
+{
+  "generatedAt": "2026-12-02T15:56:52+00:00",
+  "source": "discord-roles",
+  "guildId": "1480043733901770802",
+  "teams": {
+    "mclaren": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1142105003876679842",
+          "name": "El Krazy",
+          "display": "El Krazy | #14 | 🇬🇧",
+          "number": "14",
+          "flag": "🇬🇧",
+          "flagCode": "gb"
+        },
+        {
+          "id": "1567886399011688541",
+          "name": "Gettingoe",
+          "display": "Gettingoe | #10 | 🇮🇳",
+          "number": "10",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "reserves": [
+        {
+          "id": "1304073140275773450",
+          "name": "Twilight",
+          "display": "Twilight | #8 | 🇻🇳",
+          "number": "8",
+          "flag": "🇻🇳",
+          "flagCode": "vn"
+        }
+      ]
+    },
+    "mercedes": {
+      "ceo": [],
+      "director": [
+        {
+          "id": "1377389494478573660",
+          "name": "Zhou",
+          "display": "Zhou | CEO | 🇨🇳",
+          "number": "",
+          "flag": "🇨🇳",
+          "flagCode": "cn"
+        }
+      ],
+      "boss": [
+        {
+          "id": "1504541101472874598",
+          "name": "Bacon",
+          "display": "Bacon | TB | 🇹🇷",
+          "number": "",
+          "flag": "🇹🇷",
+          "flagCode": "tr"
+        }
+      ],
+      "principal": [],
+      "engineer": [
+        {
+          "id": "1306653271569727641",
+          "name": "Heeyomi09",
+          "display": "Heeyomi09",
+          "number": "",
+          "flag": "",
+          "flagCode": ""
+        }
+      ],
+      "drivers": [
+        {
+          "id": "861460781332430918",
+          "name": "Chico",
+          "display": "Chico | #44 | 🇮🇳",
+          "number": "44",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        },
+        {
+          "id": "1523813171490455592",
+          "name": "Gui",
+          "display": "Gui | #29 | 🇧🇷",
+          "number": "29",
+          "flag": "🇧🇷",
+          "flagCode": "br"
+        }
+      ],
+      "reserves": [
+        {
+          "id": "1018032864408895518",
+          "name": "Cloud",
+          "display": "Cloud | #9 | 🇲🇾",
+          "number": "9",
+          "flag": "🇲🇾",
+          "flagCode": "my"
+        }
+      ]
+    },
+    "red_bull": {
+      "ceo": [
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | CEO | Owner | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "director": [
+        {
+          "id": "1257657396717682729",
+          "name": "Kanzure",
+          "display": "Kanzure | #33 | 🇮🇳",
+          "number": "33",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "boss": [
+        {
+          "id": "1488710300936048783",
+          "name": "Zane",
+          "display": "Zane | TB & TP | 🇵🇭",
+          "number": "",
+          "flag": "🇵🇭",
+          "flagCode": "ph"
+        }
+      ],
+      "principal": [
+        {
+          "id": "1488710300936048783",
+          "name": "Zane",
+          "display": "Zane | TB & TP | 🇵🇭",
+          "number": "",
+          "flag": "🇵🇭",
+          "flagCode": "ph"
+        }
+      ],
+      "engineer": [
+        {
+          "id": "1289218441059762311",
+          "name": "Carrot",
+          "display": "Carrot | Engineer | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "drivers": [
+        {
+          "id": "972070626040872980",
+          "name": "Theodorable",
+          "display": "Theodorable | #99 | 🇰🇷",
+          "number": "99",
+          "flag": "🇰🇷",
+          "flagCode": "kr"
+        },
+        {
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | #3 | 🇮🇳",
+          "number": "3",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        },
+        {
+          "id": "1377478452424212611",
+          "name": "Kanzure's ALT",
+          "display": "Kanzure's ALT",
+          "number": "",
+          "flag": "",
+          "flagCode": ""
+        }
+      ],
+      "reserves": [
+        {
+          "id": "917035855254814721",
+          "name": "Hakeman",
+          "display": "Hakeman | #19 | 🇮🇳",
+          "number": "19",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ]
+    },
+    "ferrari": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "822316513524056087",
+          "name": "Kimi",
+          "display": "Kimi | #16 | 🇭🇰",
+          "number": "16",
+          "flag": "🇭🇰",
+          "flagCode": "hk"
+        },
+        {
+          "id": "940502252488130561",
+          "name": "Blox",
+          "display": "Blox | #15 | 🇮🇩",
+          "number": "15",
+          "flag": "🇮🇩",
+          "flagCode": "id"
+        }
+      ],
+      "reserves": []
+    },
+    "williams": {
+      "ceo": [
+        {
+          "id": "1483872903765164143",
+          "name": "Bence",
+          "display": "Bence | #5 | 🇭🇺",
+          "number": "5",
+          "flag": "🇭🇺",
+          "flagCode": "hu"
+        }
+      ],
+      "director": [
+        {
+          "id": "838151849231646721",
+          "name": "Sckibles",
+          "display": "Sckibles | #20 | 🇬🇧",
+          "number": "20",
+          "flag": "🇬🇧",
+          "flagCode": "gb"
+        }
+      ],
+      "boss": [
+        {
+          "id": "1007222040471801966",
+          "name": "Syxe",
+          "display": "Syxe | TB | 🇦🇹",
+          "number": "",
+          "flag": "🇦🇹",
+          "flagCode": "at"
+        }
+      ],
+      "principal": [
+        {
+          "id": "713422873196232785",
+          "name": "Yoke",
+          "display": "Yoke | TP | 🇦🇷",
+          "number": "",
+          "flag": "🇦🇷",
+          "flagCode": "ar"
+        }
+      ],
+      "engineer": [
+        {
+          "id": "1497696989733978162",
+          "name": "Laser",
+          "display": "Laser | Engineer | 🇵🇰",
+          "number": "",
+          "flag": "🇵🇰",
+          "flagCode": "pk"
+        }
+      ],
+      "drivers": [
+        {
+          "id": "838151849231646721",
+          "name": "Sckibles",
+          "display": "Sckibles | #20 | 🇬🇧",
+          "number": "20",
+          "flag": "🇬🇧",
+          "flagCode": "gb"
+        },
+        {
+          "id": "1483872903765164143",
+          "name": "Bence",
+          "display": "Bence | #5 | 🇭🇺",
+          "number": "5",
+          "flag": "🇭🇺",
+          "flagCode": "hu"
+        }
+      ],
+      "reserves": []
+    },
+    "racing_bulls": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1355868612212293702",
+          "name": "Xingchong",
+          "display": "Xingchong | #66 | 🇲🇾",
+          "number": "66",
+          "flag": "🇲🇾",
+          "flagCode": "my"
+        },
+        {
+          "id": "1477613012289458268",
+          "name": "RMA",
+          "display": "RMA | #23 | 🇪🇸",
+          "number": "23",
+          "flag": "🇪🇸",
+          "flagCode": "es"
+        },
+        {
+          "id": "1567259706961961064",
+          "name": "Nano",
+          "display": "Nano",
+          "number": "",
+          "flag": "",
+          "flagCode": ""
+        }
+      ],
+      "reserves": []
+    },
+    "audi": {
+      "ceo": [
+        {
+          "id": "1480803603475075103",
+          "name": "Athaang",
+          "display": "Athaang | CEO | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1518342751492771994",
+          "name": "Illia",
+          "display": "Illia | #25 | 🇺🇦",
+          "number": "25",
+          "flag": "🇺🇦",
+          "flagCode": "ua"
+        },
+        {
+          "id": "1536311307395928065",
+          "name": "Wibz",
+          "display": "Wibz | #41 | 🇸🇰",
+          "number": "41",
+          "flag": "🇸🇰",
+          "flagCode": "sk"
+        }
+      ],
+      "reserves": []
+    },
+    "haas": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1085225639868641330",
+          "name": "Dstdev",
+          "display": "Dstdev | #56 | 🇸🇬",
+          "number": "56",
+          "flag": "🇸🇬",
+          "flagCode": "sg"
+        },
+        {
+          "id": "1246424485431873638",
+          "name": "Altin",
+          "display": "Altin | #17 | 🇹🇷",
+          "number": "17",
+          "flag": "🇹🇷",
+          "flagCode": "tr"
+        }
+      ],
+      "reserves": []
+    },
+    "aston_martin": {
+      "ceo": [
+        {
+          "id": "967703571716005888",
+          "name": "Ryu",
+          "display": "Ryu | #36 | 🇮🇳",
+          "number": "36",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "967703571716005888",
+          "name": "Ryu",
+          "display": "Ryu | #36 | 🇮🇳",
+          "number": "36",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        },
+        {
+          "id": "967780943899275275",
+          "name": "Oof",
+          "display": "Oof | #12 | 🇵🇭",
+          "number": "12",
+          "flag": "🇵🇭",
+          "flagCode": "ph"
+        },
+        {
+          "id": "1230063098334023743",
+          "name": "Emma",
+          "display": "Emma | #27 | 🇮🇳",
+          "number": "27",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "reserves": []
+    },
+    "alpine": {
+      "ceo": [
+        {
+          "id": "1532358275280928842",
+          "name": "AeroSync",
+          "display": "AeroSync | CEO | 🇲🇾",
+          "number": "",
+          "flag": "🇲🇾",
+          "flagCode": "my"
+        }
+      ],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1528330468829958206",
+          "name": "Haroon",
+          "display": "Haroon | #21 | 🇵🇰",
+          "number": "21",
+          "flag": "🇵🇰",
+          "flagCode": "pk"
+        },
+        {
+          "id": "1569533039233605737",
+          "name": "Tommy",
+          "display": "Tommy | #67 | 🇵🇰",
+          "number": "67",
+          "flag": "🇵🇰",
+          "flagCode": "pk"
+        }
+      ],
+      "reserves": []
+    },
+    "cadillac": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1295033471194103867",
+          "name": "Jeffz",
+          "display": "Jeffz | #69 | 🇬🇧",
+          "number": "69",
+          "flag": "🇬🇧",
+          "flagCode": "gb"
+        },
+        {
+          "id": "1302285700045213718",
+          "name": "JustCool",
+          "display": "JustCool | #7 | 🇮🇳",
+          "number": "7",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "reserves": []
+    },
+    "prema": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "campos": {
+      "ceo": [
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | CEO | Owner | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "mp": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "1523813171490455592",
+          "name": "Gui",
+          "display": "Gui | #29 | 🇧🇷",
+          "number": "29",
+          "flag": "🇧🇷",
+          "flagCode": "br"
+        }
+      ],
+      "reserves": []
+    },
+    "invicta": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "trident": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "art": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "aix": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [
+        {
+          "id": "861460781332430918",
+          "name": "Chico",
+          "display": "Chico | #44 | 🇮🇳",
+          "number": "44",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
+      "reserves": []
+    },
+    "hitech": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "dams": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "var": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    },
+    "rodin": {
+      "ceo": [],
+      "director": [],
+      "boss": [],
+      "principal": [],
+      "engineer": [],
+      "drivers": [],
+      "reserves": []
+    }
+  }
+}

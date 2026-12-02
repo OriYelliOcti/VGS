@@ -1,0 +1,73 @@
+{
+  "name": "VGS",
+  "fullName": "Vortex Global Series",
+  "season": "Season 4",
+  "division": "Formula Division",
+  "tagline": "F1 and F2. One paddock.",
+  "description": "Vortex Global Series is a Roblox racing league running Formula 1 and Formula 2 on Sundays, with an Endurance Division for GT3 on Saturdays. Every seat, every team and every round lives in one place.",
+  "discord": "https://discord.gg/yyd58f3RzN",
+  "enduranceDiscord": "https://discord.gg/3am9qp6xxE",
+  "applyUrl": "https://discord.com/channels/1480043733901770802/1544622030786138183",
+  "infoUrl": "https://discord.com/channels/1480043733901770802/1576133474002280601",
+  "rulesUrl": "https://discord.com/channels/1480043733901770802/1480046381321420840",
+  "stewardsUrl": "https://discord.com/channels/1480043733901770802/1576612195171836146",
+  "reactionRolesUrl": "https://discord.com/channels/1480043733901770802/1567538695110656093",
+  "standingsUrl": "https://discord.com/channels/1480043733901770802/1480060454846988298",
+  "resultsUrl": "https://discord.com/channels/1480043733901770802/1544760892187611218",
+  "calendarUrl": "https://discord.com/channels/1480043733901770802/1500858664548827331",
+  "members": 202,
+  "teamCount": 22,
+  "roundsCompleted": 2,
+  "prizePool": {
+    "label": "800 Robux",
+    "wdc": [350, 200, 100],
+    "wcc": [150]
+  },
+  "game": {
+    "name": "Formula Venturi 26",
+    "url": "https://www.roblox.com/games/123735803428576/Formula-Venturi-26"
+  },
+  "gt3Game": {
+    "name": "Grand Touring Masters 2",
+    "url": "https://www.roblox.com/games/88675427467642/grand-touring-masters-2"
+  },
+  "series": [
+    {
+      "key": "f1",
+      "name": "Formula 1",
+      "division": "Formula Division",
+      "day": "Sunday",
+      "start": "10:25",
+      "end": "11:35",
+      "hosts": ["Gearhead", "Theodorable"],
+      "note": "Qualifying, grid formation and the race."
+    },
+    {
+      "key": "f2",
+      "name": "Formula 2",
+      "division": "Formula Division",
+      "day": "Sunday",
+      "start": "12:30",
+      "end": "13:30",
+      "hosts": ["Drc", "Gearhead"],
+      "note": "The second half of the Sunday double-header."
+    },
+    {
+      "key": "gt3",
+      "name": "GT3",
+      "division": "Endurance Division",
+      "day": "Saturday",
+      "start": "12:30",
+      "end": "13:30",
+      "hosts": ["Nami", "Gearhead"],
+      "note": "Runs in the Endurance Division server."
+    }
+  ],
+  "chain": [
+    { "name": "Gearhead", "role": "Main Owner / Founder", "detail": "F1 Host" },
+    { "name": "Dragon", "role": "Owner / High Official", "detail": "" },
+    { "name": "Drc", "role": "Owner", "detail": "F2 Host" },
+    { "name": "FiA", "role": "Officials", "detail": "Stewards and appeals" }
+  ],
+  "updated": "2026-12-02"
+}
