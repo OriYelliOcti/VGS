@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:26:45+00:00",
+  "generatedAt": "2026-12-02T17:51:16+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -105,7 +105,7 @@
         {
           "id": "1480505788127776819",
           "name": "Dragon",
-          "display": "Dragon | CEO | Owner | 🇮🇳",
+          "display": "Dragon | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in"
@@ -115,8 +115,16 @@
         {
           "id": "1257657396717682729",
           "name": "Kanzure",
-          "display": "Kanzure | #33 | 🇮🇳",
-          "number": "33",
+          "display": "Kanzure | Director | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        },
+        {
+          "id": "1377478452424212611",
+          "name": "Kanzure",
+          "display": "Kanzure | Director | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in"
         }
@@ -167,14 +175,6 @@
           "number": "3",
           "flag": "🇮🇳",
           "flagCode": "in"
-        },
-        {
-          "id": "1377478452424212611",
-          "name": "Kanzure's ALT",
-          "display": "Kanzure's ALT",
-          "number": "",
-          "flag": "",
-          "flagCode": ""
         }
       ],
       "reserves": [
@@ -295,7 +295,16 @@
       "reserves": []
     },
     "racing_bulls": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | CEO | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],
@@ -507,7 +516,7 @@
         {
           "id": "1480505788127776819",
           "name": "Dragon",
-          "display": "Dragon | CEO | Owner | 🇮🇳",
+          "display": "Dragon | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in"
