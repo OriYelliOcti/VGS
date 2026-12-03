@@ -11,6 +11,14 @@ const VGS = (() => {
     return data;
   }
 
+  async function jsonOptional(path, fallback) {
+    try {
+      return await json(path);
+    } catch (error) {
+      return fallback;
+    }
+  }
+
   const esc = (value) =>
     String(value ?? "").replace(/[&<>"']/g, (character) =>
       ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[character])
@@ -118,7 +126,7 @@ const VGS = (() => {
     console.error(error);
   }
 
-  return { json, esc, teamLookup, teamOf, dateFmt, shell, pageHero, fail };
+  return { json, jsonOptional, esc, teamLookup, teamOf, dateFmt, shell, pageHero, fail };
 })();
 
 window.VGS = VGS;
@@ -135,10 +143,25 @@ function flagImg(code, label = "", extra = "") {
   return `<img class="flag-img${extra ? ` ${extra}` : ""}" src="assets/flags/${VGS.esc(code)}.png" alt="${VGS.esc(label)}" width="20" height="15" loading="lazy">`;
 }
 
-function personPill(person) {
+function avatarFor(avatars, person) {
+  const known = avatars && avatars.people && avatars.people[person.id];
+  if (known && known.avatar) return known;
+  // No Roblox headshot yet: fall back to the picture the member uses on Discord.
+  if (person.avatar) return { avatar: person.avatar };
+  return null;
+}
+
+function personPill(person, avatars) {
+  const known = avatarFor(avatars, person);
   const number = person.number ? `<span class="num">#${VGS.esc(person.number)}</span>` : "";
   const flag = flagImg(person.flagCode, person.name);
-  return `<div class="driver-pill"><b>${VGS.esc(person.name)}</b>${number}${flag}</div>`;
+  const face = known
+    ? `<img class="avatar-img" src="${VGS.esc(known.avatar)}" alt="" width="26" height="26" loading="lazy" referrerpolicy="no-referrer">`
+    : `<span class="avatar-fallback" aria-hidden="true">${VGS.esc((person.name || "?").trim().charAt(0))}</span>`;
+  const name = known && known.userId
+    ? `<a class="pill-name" href="https://www.roblox.com/users/${VGS.esc(known.userId)}/profile" target="_blank" rel="noopener" title="${VGS.esc(known.username)} on Roblox">${VGS.esc(person.name)}</a>`
+    : `<b>${VGS.esc(person.name)}</b>`;
+  return `<div class="driver-pill">${face}${name}${number}${flag}</div>`;
 }
 
 function divisionChip(division) {
@@ -386,9 +409,10 @@ async function renderHome(league) {
 
 /* ------------------------------------------------------------------ grid */
 async function renderGrid() {
-  const [teamsData, lineups] = await Promise.all([
+  const [teamsData, lineups, avatars] = await Promise.all([
     VGS.json("data/teams.json"),
     VGS.json("data/lineups.json"),
+    VGS.jsonOptional("data/avatars.json", { people: {} }),
   ]);
   const teams = teamsData.teams;
   const f1Drivers = teams.filter((team) => team.division === "F1")
@@ -401,11 +425,11 @@ async function renderGrid() {
     const drivers = roster.drivers || [];
     const reserves = roster.reserves || [];
     const filled = seatCount(roster);
-    const driverCells = drivers.map(personPill);
+    const driverCells = drivers.map((person) => personPill(person, avatars));
     for (let index = driverCells.length; index < 2; index += 1) {
       driverCells.push(`<div class="open-seat">Open race seat — apply</div>`);
     }
-    const reserveCells = reserves.map(personPill);
+    const reserveCells = reserves.map((person) => personPill(person, avatars));
     if (!reserveCells.length) reserveCells.push(`<div class="open-seat">No reserve signed</div>`);
 
     const staffSlots = [

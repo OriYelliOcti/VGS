@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-02T17:51:16+00:00",
+  "generatedAt": "2026-12-03T16:39:51+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
     "mclaren": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1224783002094014546",
+          "name": "Stoffel",
+          "display": "Stoffel | CEO | 🇧🇪",
+          "number": "",
+          "flag": "🇧🇪",
+          "flagCode": "be",
+          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/64d4deca00e5f35ff66fad436e553f37.png?size=64"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],
@@ -16,7 +26,8 @@
           "display": "El Krazy | #14 | 🇬🇧",
           "number": "14",
           "flag": "🇬🇧",
-          "flagCode": "gb"
+          "flagCode": "gb",
+          "avatar": "https://cdn.discordapp.com/avatars/1142105003876679842/cdb0eff8336cb511f55ba4cd628395bd.png?size=64"
         },
         {
           "id": "1567886399011688541",
@@ -24,7 +35,8 @@
           "display": "Gettingoe | #10 | 🇮🇳",
           "number": "10",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/c75462b4940cfb544d9f81d633d6efb7.png?size=64"
         }
       ],
       "reserves": [
@@ -34,32 +46,25 @@
           "display": "Twilight | #8 | 🇻🇳",
           "number": "8",
           "flag": "🇻🇳",
-          "flagCode": "vn"
+          "flagCode": "vn",
+          "avatar": "https://cdn.discordapp.com/avatars/1304073140275773450/0e136b2aa68d5aae0bfbe2154a05d17d.png?size=64"
         }
       ]
     },
     "mercedes": {
-      "ceo": [],
-      "director": [
+      "ceo": [
         {
           "id": "1377389494478573660",
           "name": "Zhou",
           "display": "Zhou | CEO | 🇨🇳",
           "number": "",
           "flag": "🇨🇳",
-          "flagCode": "cn"
+          "flagCode": "cn",
+          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/2a1a1e8f94b16b62aff8d928ff2581c7.png?size=64"
         }
       ],
-      "boss": [
-        {
-          "id": "1504541101472874598",
-          "name": "Bacon",
-          "display": "Bacon | TB | 🇹🇷",
-          "number": "",
-          "flag": "🇹🇷",
-          "flagCode": "tr"
-        }
-      ],
+      "director": [],
+      "boss": [],
       "principal": [],
       "engineer": [
         {
@@ -68,7 +73,8 @@
           "display": "Heeyomi09",
           "number": "",
           "flag": "",
-          "flagCode": ""
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1306653271569727641/e55a4d92d6d6f1934566ef10c853da96.png?size=64"
         }
       ],
       "drivers": [
@@ -78,7 +84,8 @@
           "display": "Chico | #44 | 🇮🇳",
           "number": "44",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/861460781332430918/daa067387a3879f131ded4341af264d2.png?size=64"
         },
         {
           "id": "1523813171490455592",
@@ -86,7 +93,8 @@
           "display": "Gui | #29 | 🇧🇷",
           "number": "29",
           "flag": "🇧🇷",
-          "flagCode": "br"
+          "flagCode": "br",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/5.png"
         }
       ],
       "reserves": [
@@ -96,7 +104,8 @@
           "display": "Cloud | #9 | 🇲🇾",
           "number": "9",
           "flag": "🇲🇾",
-          "flagCode": "my"
+          "flagCode": "my",
+          "avatar": "https://cdn.discordapp.com/avatars/1018032864408895518/21d7cabb8993fd646a1d35e36975ec97.png?size=64"
         }
       ]
     },
@@ -108,7 +117,8 @@
           "display": "Dragon | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "director": [
@@ -118,7 +128,8 @@
           "display": "Kanzure | Director | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1257657396717682729/c36eba6fa3c826dca5a8f9b31ec5ed57.png?size=64"
         },
         {
           "id": "1377478452424212611",
@@ -126,29 +137,12 @@
           "display": "Kanzure | Director | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1377478452424212611/8569adcbd36c70a7578c017bf5604ea5.png?size=64"
         }
       ],
-      "boss": [
-        {
-          "id": "1488710300936048783",
-          "name": "Zane",
-          "display": "Zane | TB & TP | 🇵🇭",
-          "number": "",
-          "flag": "🇵🇭",
-          "flagCode": "ph"
-        }
-      ],
-      "principal": [
-        {
-          "id": "1488710300936048783",
-          "name": "Zane",
-          "display": "Zane | TB & TP | 🇵🇭",
-          "number": "",
-          "flag": "🇵🇭",
-          "flagCode": "ph"
-        }
-      ],
+      "boss": [],
+      "principal": [],
       "engineer": [
         {
           "id": "1289218441059762311",
@@ -156,7 +150,8 @@
           "display": "Carrot | Engineer | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1289218441059762311/1aeee0fd13e882d0e73b1301d74ff048.png?size=64"
         }
       ],
       "drivers": [
@@ -166,7 +161,8 @@
           "display": "Theodorable | #99 | 🇰🇷",
           "number": "99",
           "flag": "🇰🇷",
-          "flagCode": "kr"
+          "flagCode": "kr",
+          "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_e87d59154ed14094f25030b5eb0ef729.png?size=64"
         },
         {
           "id": "1193099281121427530",
@@ -174,7 +170,8 @@
           "display": "Nami | #3 | 🇮🇳",
           "number": "3",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
         }
       ],
       "reserves": [
@@ -184,19 +181,21 @@
           "display": "Hakeman | #19 | 🇮🇳",
           "number": "19",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/917035855254814721/5f4c45ab75e2069b4b85a94408e29e32.png?size=64"
         }
       ]
     },
     "ferrari": {
       "ceo": [
         {
-          "id": "1570840761136844823",
-          "name": "Luke",
-          "display": "Luke | CEO | 🇬🇧",
+          "id": "1250855857802051641",
+          "name": "Dex",
+          "display": "Dex | CEO | 🇿🇦",
           "number": "",
-          "flag": "🇬🇧",
-          "flagCode": "gb"
+          "flag": "🇿🇦",
+          "flagCode": "za",
+          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/f1a085cca87db32356f4478f9e94a474.png?size=64"
         }
       ],
       "director": [],
@@ -210,7 +209,8 @@
           "display": "Kimi | #16 | 🇭🇰",
           "number": "16",
           "flag": "🇭🇰",
-          "flagCode": "hk"
+          "flagCode": "hk",
+          "avatar": "https://cdn.discordapp.com/avatars/822316513524056087/22fc5b7e08a6e3ef8032785e3b5db2ee.png?size=64"
         },
         {
           "id": "940502252488130561",
@@ -218,7 +218,8 @@
           "display": "Blox | #15 | 🇮🇩",
           "number": "15",
           "flag": "🇮🇩",
-          "flagCode": "id"
+          "flagCode": "id",
+          "avatar": "https://cdn.discordapp.com/avatars/940502252488130561/e856f1b4159ab2433a6ffbc0d184c4be.png?size=64"
         }
       ],
       "reserves": []
@@ -231,39 +232,23 @@
           "display": "Bence | #5 | 🇭🇺",
           "number": "5",
           "flag": "🇭🇺",
-          "flagCode": "hu"
+          "flagCode": "hu",
+          "avatar": "https://cdn.discordapp.com/avatars/1483872903765164143/d373fe63ad1225aea594850315692f8e.png?size=64"
         }
       ],
       "director": [
         {
-          "id": "838151849231646721",
-          "name": "Sckibles",
-          "display": "Sckibles | #20 | 🇬🇧",
-          "number": "20",
-          "flag": "🇬🇧",
-          "flagCode": "gb"
-        }
-      ],
-      "boss": [
-        {
-          "id": "1007222040471801966",
-          "name": "Syxe",
-          "display": "Syxe | TB | 🇦🇹",
-          "number": "",
-          "flag": "🇦🇹",
-          "flagCode": "at"
-        }
-      ],
-      "principal": [
-        {
           "id": "713422873196232785",
-          "name": "Yoke",
-          "display": "Yoke | TP | 🇦🇷",
+          "name": "Yokes",
+          "display": "Yokes | TM | 🇦🇷",
           "number": "",
           "flag": "🇦🇷",
-          "flagCode": "ar"
+          "flagCode": "ar",
+          "avatar": "https://cdn.discordapp.com/avatars/713422873196232785/895c3b9ef02491e8bbcaa42b2bda2d40.png?size=64"
         }
       ],
+      "boss": [],
+      "principal": [],
       "engineer": [
         {
           "id": "1497696989733978162",
@@ -271,7 +256,8 @@
           "display": "Laser | Engineer | 🇵🇰",
           "number": "",
           "flag": "🇵🇰",
-          "flagCode": "pk"
+          "flagCode": "pk",
+          "avatar": "https://cdn.discordapp.com/avatars/1497696989733978162/5ad03ac3f4a6e7d3a653142ee13bf095.png?size=64"
         }
       ],
       "drivers": [
@@ -281,7 +267,8 @@
           "display": "Sckibles | #20 | 🇬🇧",
           "number": "20",
           "flag": "🇬🇧",
-          "flagCode": "gb"
+          "flagCode": "gb",
+          "avatar": "https://cdn.discordapp.com/avatars/838151849231646721/1cdeb596c298a440a9f238262f1d49fc.png?size=64"
         },
         {
           "id": "1483872903765164143",
@@ -289,7 +276,8 @@
           "display": "Bence | #5 | 🇭🇺",
           "number": "5",
           "flag": "🇭🇺",
-          "flagCode": "hu"
+          "flagCode": "hu",
+          "avatar": "https://cdn.discordapp.com/avatars/1483872903765164143/d373fe63ad1225aea594850315692f8e.png?size=64"
         }
       ],
       "reserves": []
@@ -302,7 +290,8 @@
           "display": "Dragon | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "director": [],
@@ -316,7 +305,8 @@
           "display": "Xingchong | #66 | 🇲🇾",
           "number": "66",
           "flag": "🇲🇾",
-          "flagCode": "my"
+          "flagCode": "my",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/2.png"
         },
         {
           "id": "1477613012289458268",
@@ -324,7 +314,8 @@
           "display": "RMA | #23 | 🇪🇸",
           "number": "23",
           "flag": "🇪🇸",
-          "flagCode": "es"
+          "flagCode": "es",
+          "avatar": "https://cdn.discordapp.com/avatars/1477613012289458268/f3e4d102d086ca65d6cc0c7ff75ad69a.png?size=64"
         },
         {
           "id": "1567259706961961064",
@@ -332,7 +323,8 @@
           "display": "Nano",
           "number": "",
           "flag": "",
-          "flagCode": ""
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1567259706961961064/83aba1aca4cbb220199541362d764ac4.png?size=64"
         }
       ],
       "reserves": []
@@ -345,7 +337,8 @@
           "display": "Athaang | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480803603475075103/2ce6be9a9049dc63e42dd673205406dd.png?size=64"
         }
       ],
       "director": [],
@@ -359,7 +352,8 @@
           "display": "Illia | #25 | 🇺🇦",
           "number": "25",
           "flag": "🇺🇦",
-          "flagCode": "ua"
+          "flagCode": "ua",
+          "avatar": "https://cdn.discordapp.com/avatars/1518342751492771994/2cd91fa593375a4e283ac9417c7f86b8.png?size=64"
         },
         {
           "id": "1536311307395928065",
@@ -367,13 +361,24 @@
           "display": "Wibz | #41 | 🇸🇰",
           "number": "41",
           "flag": "🇸🇰",
-          "flagCode": "sk"
+          "flagCode": "sk",
+          "avatar": "https://cdn.discordapp.com/avatars/1536311307395928065/37dae657c2d44bc44d3ca3a3e54defe1.png?size=64"
         }
       ],
       "reserves": []
     },
     "haas": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1250855857802051641",
+          "name": "Dex",
+          "display": "Dex | CEO | 🇿🇦",
+          "number": "",
+          "flag": "🇿🇦",
+          "flagCode": "za",
+          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/f1a085cca87db32356f4478f9e94a474.png?size=64"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],
@@ -385,7 +390,8 @@
           "display": "Dstdev | #56 | 🇸🇬",
           "number": "56",
           "flag": "🇸🇬",
-          "flagCode": "sg"
+          "flagCode": "sg",
+          "avatar": "https://cdn.discordapp.com/avatars/1085225639868641330/c46ee7a96f1ee6a81b6d68e3e3b3af12.png?size=64"
         },
         {
           "id": "1246424485431873638",
@@ -393,7 +399,8 @@
           "display": "Altin | #17 | 🇹🇷",
           "number": "17",
           "flag": "🇹🇷",
-          "flagCode": "tr"
+          "flagCode": "tr",
+          "avatar": "https://cdn.discordapp.com/avatars/1246424485431873638/266a8311e6c44d54a4cba4b8be29ec26.png?size=64"
         }
       ],
       "reserves": []
@@ -406,7 +413,8 @@
           "display": "Ryu | #36 | 🇮🇳",
           "number": "36",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/967703571716005888/1369189b96090c35d2671cf0edd1c1d9.png?size=64"
         }
       ],
       "director": [],
@@ -420,7 +428,8 @@
           "display": "Ryu | #36 | 🇮🇳",
           "number": "36",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/967703571716005888/1369189b96090c35d2671cf0edd1c1d9.png?size=64"
         },
         {
           "id": "967780943899275275",
@@ -428,15 +437,8 @@
           "display": "Oof | #12 | 🇵🇭",
           "number": "12",
           "flag": "🇵🇭",
-          "flagCode": "ph"
-        },
-        {
-          "id": "1230063098334023743",
-          "name": "Emma",
-          "display": "Emma | #27 | 🇮🇳",
-          "number": "27",
-          "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "ph",
+          "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/69c5b4dcc7d00c4be29160a4d7272c2e.png?size=64"
         }
       ],
       "reserves": []
@@ -449,7 +451,8 @@
           "display": "AeroSync | CEO | 🇲🇾",
           "number": "",
           "flag": "🇲🇾",
-          "flagCode": "my"
+          "flagCode": "my",
+          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/18ecf0e2bd120989464ef48310c16262.png?size=64"
         }
       ],
       "director": [],
@@ -463,7 +466,8 @@
           "display": "Haroon | #21 | 🇵🇰",
           "number": "21",
           "flag": "🇵🇰",
-          "flagCode": "pk"
+          "flagCode": "pk",
+          "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/81ae6b8acfe30de24fb6e68504586ec8.png?size=64"
         },
         {
           "id": "1569533039233605737",
@@ -471,13 +475,24 @@
           "display": "Tommy | #67 | 🇵🇰",
           "number": "67",
           "flag": "🇵🇰",
-          "flagCode": "pk"
+          "flagCode": "pk",
+          "avatar": "https://cdn.discordapp.com/avatars/1569533039233605737/2e32b2e765c5497f1c04de0df5835c74.png?size=64"
         }
       ],
       "reserves": []
     },
     "cadillac": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1089804934465204254",
+          "name": "AO",
+          "display": "AO | CEO | 🇬🇧",
+          "number": "",
+          "flag": "🇬🇧",
+          "flagCode": "gb",
+          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/78b6f00f40b6ac4b088b395ad71eea03.png?size=64"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],
@@ -489,7 +504,8 @@
           "display": "Jeffz | #69 | 🇬🇧",
           "number": "69",
           "flag": "🇬🇧",
-          "flagCode": "gb"
+          "flagCode": "gb",
+          "avatar": "https://cdn.discordapp.com/avatars/1295033471194103867/83e44194f098dcc444a6892d9fce1cdd.png?size=64"
         },
         {
           "id": "1302285700045213718",
@@ -497,7 +513,8 @@
           "display": "JustCool | #7 | 🇮🇳",
           "number": "7",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1302285700045213718/6f0e22077efd3afd581c4e44a3b5c47f.png?size=64"
         }
       ],
       "reserves": []
@@ -519,7 +536,8 @@
           "display": "Dragon | CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
-          "flagCode": "in"
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "director": [],
@@ -542,7 +560,8 @@
           "display": "Gui | #29 | 🇧🇷",
           "number": "29",
           "flag": "🇧🇷",
-          "flagCode": "br"
+          "flagCode": "br",
+          "avatar": "https://cdn.discordapp.com/embed/avatars/5.png"
         }
       ],
       "reserves": []
@@ -580,16 +599,7 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [
-        {
-          "id": "861460781332430918",
-          "name": "Chico",
-          "display": "Chico | #44 | 🇮🇳",
-          "number": "44",
-          "flag": "🇮🇳",
-          "flagCode": "in"
-        }
-      ],
+      "drivers": [],
       "reserves": []
     },
     "hitech": {

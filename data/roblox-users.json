@@ -1,0 +1,4 @@
+{
+  "_note": "Discord user id  ->  Roblox username. Fill a line per driver and run tools/sync_avatars.py (the GitHub workflow does it every six hours). Nothing is guessed: a name that the Roblox API cannot find is left out and the site keeps showing a team-coloured initial.",
+  "people": {}
+}

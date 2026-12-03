@@ -98,7 +98,19 @@ def person(member):
         "number": number,
         "flag": flag,
         "flagCode": flag_code,
+        "avatar": discord_avatar(user),
     }
+
+
+def discord_avatar(user):
+    """Profile picture the member already has on Discord."""
+    user_id = user.get("id")
+    if not user_id:
+        return ""
+    digest = user.get("avatar")
+    if digest:
+        return f"https://cdn.discordapp.com/avatars/{user_id}/{digest}.png?size=64"
+    return f"https://cdn.discordapp.com/embed/avatars/{(int(user_id) >> 22) % 6}.png"
 
 
 def main():

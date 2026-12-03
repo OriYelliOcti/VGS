@@ -563,6 +563,29 @@ button { font: inherit; color: inherit; }
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
 }
 .flag-img.flag-lg { width: 30px; height: 22px; border-radius: 3px; vertical-align: 0; }
+.avatar-img {
+  flex: 0 0 auto;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.avatar-fallback {
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--team, #39435a);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+}
 .driver-pill .flag-img { margin-left: auto; }
 .poster-title .flag-img { margin-bottom: 7px; }
 .team-dot {
@@ -1001,7 +1024,9 @@ button { font: inherit; color: inherit; }
   background: rgba(255, 255, 255, 0.025);
   font-size: 12.5px;
 }
-.driver-pill b { min-width: 0; overflow: hidden; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
+.driver-pill b, .driver-pill .pill-name { min-width: 0; overflow: hidden; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
+.driver-pill .pill-name { color: inherit; text-decoration: none; }
+.driver-pill .pill-name:hover { color: var(--ink); text-decoration: underline; }
 .driver-pill .num { color: var(--muted-2); font-size: 10px; }
 .driver-pill .flag { margin-left: auto; font-size: 13px; }
 .open-seat {
