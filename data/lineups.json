@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:57:19+00:00",
+  "generatedAt": "2026-12-05T15:36:51+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/4c3b408b03204f62fa0fe6314aa221a1.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/d57e4521c767721ac11004096df30164.png?size=64"
         }
       ],
       "reserves": [
@@ -213,6 +213,15 @@
           "avatar": "https://cdn.discordapp.com/avatars/822316513524056087/59d6327ad848d6c84af54e8cba2bf633.png?size=64"
         },
         {
+          "id": "844172008706670593",
+          "name": "Kyo",
+          "display": "Kyo | #23 | 🇮🇶",
+          "number": "23",
+          "flag": "🇮🇶",
+          "flagCode": "iq",
+          "avatar": "https://cdn.discordapp.com/avatars/844172008706670593/2a83b7fb815c0b0387520ba6e94dacf6.png?size=64"
+        },
+        {
           "id": "940502252488130561",
           "name": "Blox",
           "display": "Blox | #15 | 🇮🇩",
@@ -379,7 +388,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/f1a085cca87db32356f4478f9e94a474.png?size=64"
         }
       ],
-      "director": [],
+      "director": [
+        {
+          "id": "1568715936712892636",
+          "name": "Carlos",
+          "display": "Carlos | TM | 🇿🇦",
+          "number": "",
+          "flag": "🇿🇦",
+          "flagCode": "za",
+          "avatar": "https://cdn.discordapp.com/avatars/1568715936712892636/acea4b2a211e237aac765cb455e32499.png?size=64"
+        }
+      ],
       "boss": [],
       "principal": [],
       "engineer": [],
@@ -505,7 +524,7 @@
           "number": "69",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1295033471194103867/83e44194f098dcc444a6892d9fce1cdd.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1295033471194103867/e30055ae0d68a7e06e6a4f8dbf70926e.png?size=64"
         },
         {
           "id": "1302285700045213718",
