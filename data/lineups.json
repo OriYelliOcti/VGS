@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:29:55+00:00",
+  "generatedAt": "2026-12-06T20:29:42+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -222,17 +222,7 @@
           "avatar": "https://cdn.discordapp.com/avatars/940502252488130561/e856f1b4159ab2433a6ffbc0d184c4be.png?size=64"
         }
       ],
-      "reserves": [
-        {
-          "id": "822316513524056087",
-          "name": "Kimi",
-          "display": "Kimi | #16 | 🇭🇰",
-          "number": "16",
-          "flag": "🇭🇰",
-          "flagCode": "hk",
-          "avatar": "https://cdn.discordapp.com/avatars/822316513524056087/59d6327ad848d6c84af54e8cba2bf633.png?size=64"
-        }
-      ]
+      "reserves": []
     },
     "williams": {
       "ceo": [
