@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:01:56+00:00",
+  "generatedAt": "2026-12-06T07:29:55+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/48102bb9946eee9bee6caf4967926dad.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/d4cce781855a73d54f82074620013213.png?size=64"
         }
       ],
       "reserves": [
@@ -125,7 +125,7 @@
         {
           "id": "1257657396717682729",
           "name": "Kanzure",
-          "display": "Kanzure | Director | 🇮🇳",
+          "display": "Kanzure | TM | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -134,7 +134,7 @@
         {
           "id": "1377478452424212611",
           "name": "Kanzure",
-          "display": "Kanzure | Director | 🇮🇳",
+          "display": "Kanzure | TM| 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -204,15 +204,6 @@
       "engineer": [],
       "drivers": [
         {
-          "id": "822316513524056087",
-          "name": "Kimi",
-          "display": "Kimi | #16 | 🇭🇰",
-          "number": "16",
-          "flag": "🇭🇰",
-          "flagCode": "hk",
-          "avatar": "https://cdn.discordapp.com/avatars/822316513524056087/59d6327ad848d6c84af54e8cba2bf633.png?size=64"
-        },
-        {
           "id": "844172008706670593",
           "name": "Kyo",
           "display": "Kyo | #23 | 🇮🇶",
@@ -231,7 +222,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/940502252488130561/e856f1b4159ab2433a6ffbc0d184c4be.png?size=64"
         }
       ],
-      "reserves": []
+      "reserves": [
+        {
+          "id": "822316513524056087",
+          "name": "Kimi",
+          "display": "Kimi | #16 | 🇭🇰",
+          "number": "16",
+          "flag": "🇭🇰",
+          "flagCode": "hk",
+          "avatar": "https://cdn.discordapp.com/avatars/822316513524056087/59d6327ad848d6c84af54e8cba2bf633.png?size=64"
+        }
+      ]
     },
     "williams": {
       "ceo": [
@@ -425,31 +426,12 @@
       "reserves": []
     },
     "aston_martin": {
-      "ceo": [
-        {
-          "id": "967703571716005888",
-          "name": "Ryu",
-          "display": "Ryu | #36 | 🇮🇳",
-          "number": "36",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/967703571716005888/1369189b96090c35d2671cf0edd1c1d9.png?size=64"
-        }
-      ],
+      "ceo": [],
       "director": [],
       "boss": [],
       "principal": [],
       "engineer": [],
       "drivers": [
-        {
-          "id": "967703571716005888",
-          "name": "Ryu",
-          "display": "Ryu | #36 | 🇮🇳",
-          "number": "36",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/967703571716005888/1369189b96090c35d2671cf0edd1c1d9.png?size=64"
-        },
         {
           "id": "967780943899275275",
           "name": "Oof",
@@ -458,9 +440,28 @@
           "flag": "🇵🇭",
           "flagCode": "ph",
           "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/69c5b4dcc7d00c4be29160a4d7272c2e.png?size=64"
+        },
+        {
+          "id": "985476322149171221",
+          "name": "Vini",
+          "display": "Vini | #97 | 🇳🇱",
+          "number": "97",
+          "flag": "🇳🇱",
+          "flagCode": "nl",
+          "avatar": "https://cdn.discordapp.com/avatars/985476322149171221/103a9a902bf0a723a2f0e484684aa9b4.png?size=64"
         }
       ],
-      "reserves": []
+      "reserves": [
+        {
+          "id": "967703571716005888",
+          "name": "Ryu",
+          "display": "Ryu | #36 | 🇮🇳",
+          "number": "36",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/967703571716005888/1369189b96090c35d2671cf0edd1c1d9.png?size=64"
+        }
+      ]
     },
     "alpine": {
       "ceo": [
