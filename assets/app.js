@@ -126,7 +126,73 @@ const VGS = (() => {
     console.error(error);
   }
 
-  return { json, jsonOptional, esc, teamLookup, teamOf, dateFmt, shell, pageHero, fail };
+  /* Session times in the data are UTC; show them on the visitor's own clock. */
+  const timeZone = (() => {
+    try {
+      return Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
+    } catch (error) {
+      return "UTC";
+    }
+  })();
+
+  const WEEKDAYS = {
+    sunday: 0,
+    monday: 1,
+    tuesday: 2,
+    wednesday: 3,
+    thursday: 4,
+    friday: 5,
+    saturday: 6,
+  };
+
+  const parseClock = (value) => {
+    const match = /^(\d{1,2}):(\d{2})$/.exec(String(value || "").trim());
+    if (!match) return null;
+    const hour = Number(match[1]);
+    const minute = Number(match[2]);
+    if (hour > 23 || minute > 59) return null;
+    return { hour, minute };
+  };
+
+  // A UTC "HH:MM" on the next occurrence of `day`, displayed in `zone`.
+  const rangeIn = (zone, start, end, day = null) => {
+    const from = parseClock(start);
+    const to = parseClock(end);
+    if (!zone || !from || !to) return null;
+    try {
+      const now = new Date();
+      const weekday = WEEKDAYS[String(day || "").toLowerCase()];
+      const offset = weekday === undefined ? 0 : (weekday - now.getUTCDay() + 7) % 7;
+      const midnight = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + offset);
+      const startAt = new Date(midnight + (from.hour * 60 + from.minute) * 60000);
+      let endAt = new Date(midnight + (to.hour * 60 + to.minute) * 60000);
+      if (endAt <= startAt) endAt = new Date(endAt.getTime() + 86400000);
+      const clock = new Intl.DateTimeFormat("en-GB", {
+        hour: "2-digit",
+        minute: "2-digit",
+        hourCycle: "h23",
+        timeZone: zone,
+      });
+      const localDay = new Intl.DateTimeFormat("en-GB", { weekday: "long", timeZone: zone }).format(startAt);
+      const zonePart = new Intl.DateTimeFormat("en-GB", { timeZone: zone, timeZoneName: "short" })
+        .formatToParts(startAt)
+        .find((part) => part.type === "timeZoneName");
+      return {
+        start: clock.format(startAt),
+        end: clock.format(endAt),
+        day: localDay,
+        shortDay: localDay.slice(0, 3),
+        zone: zonePart ? zonePart.value : zone,
+        utc: `${start}–${end} UTC`,
+      };
+    } catch (error) {
+      return null;
+    }
+  };
+
+  const localRange = (start, end, day = null) => rangeIn(timeZone, start, end, day);
+
+  return { json, jsonOptional, esc, teamLookup, teamOf, dateFmt, shell, pageHero, fail, timeZone, rangeIn, localRange };
 })();
 
 window.VGS = VGS;
@@ -173,13 +239,22 @@ function teamDot(team) {
 }
 
 function formatCard(series) {
+  const local = VGS.localRange(series.start, series.end, series.day);
+  const time = local
+    ? `${VGS.esc(local.start)}–${VGS.esc(local.end)} <span>${VGS.esc(local.zone)}</span>`
+    : `${VGS.esc(series.start)}–${VGS.esc(series.end)} <span>UTC</span>`;
+  const day = local
+    ? local.day === series.day
+      ? local.day
+      : `${series.day} UTC · ${local.day} local`
+    : series.day;
   return `<article class="format-card">
     <div class="format-top">
       <h3>${VGS.esc(series.name)}</h3>
       <span class="chip">${VGS.esc(series.division)}</span>
     </div>
-    <p class="time">${VGS.esc(series.start)}–${VGS.esc(series.end)} <span>UTC</span></p>
-    <p class="day">${VGS.esc(series.day)} · ${VGS.esc(series.note)}</p>
+    <p class="time"${local ? ` title="${VGS.esc(local.utc)}"` : ""}>${time}</p>
+    <p class="day">${VGS.esc(day)} · ${VGS.esc(series.note)}</p>
     <p class="hosts">Hosted by <b>${series.hosts.map(VGS.esc).join(" & ")}</b></p>
   </article>`;
 }
@@ -251,6 +326,8 @@ async function renderHome(league) {
   const teams = teamsData.teams;
   const f1Teams = teams.filter((team) => team.division === "F1");
   const f2Teams = teams.filter((team) => team.division === "F2");
+  const gt3 = league.series.find((series) => series.key === "gt3");
+  const gt3Local = gt3 ? VGS.localRange(gt3.start, gt3.end, gt3.day) : null;
   const f1Drivers = f1Teams.reduce((count, team) => count + (lineups.teams[team.key]?.drivers?.length || 0), 0);
   const f2Drivers = f2Teams.reduce((count, team) => count + (lineups.teams[team.key]?.drivers?.length || 0), 0);
   const top = standings.drivers[0];
@@ -263,7 +340,7 @@ async function renderHome(league) {
         <div>
           <p class="eyebrow"><i></i>${VGS.esc(league.season)} <span class="muted">· ${VGS.esc(league.division)}</span></p>
           <h1 class="display"><span>Vortex</span><span class="outline">Global</span><span class="red">Series</span></h1>
-          <p class="lead"><strong>F1 and F2. One paddock.</strong> A Roblox racing league where the teams are real, the seats are written down and every round is published. Sundays belong to the formula cars; Saturdays belong to GT3.</p>
+          <p class="lead"><strong>F1 and F2. One paddock.</strong> A Roblox racing league where the teams are real, the seats are written down and every round is published. Sundays belong to the formula cars; Saturdays belong to GT3 — league days in UTC.</p>
           <div class="actions">
             <a class="btn btn-primary" href="join.html">Join the grid <span class="arrow">→</span></a>
             <a class="btn btn-ghost" href="grid.html">Explore the teams</a>
@@ -288,8 +365,8 @@ async function renderHome(league) {
     <div class="ticker"><div class="ticker-inner">
       <span class="live">Season break</span><span class="sep">/</span>
       <span>Round 3 · TBA</span><span class="sep">/</span>
-      <span>F1 &amp; F2 · Sundays</span><span class="sep">/</span>
-      <span>GT3 · Saturdays</span><span class="sep">/</span>
+      <span>F1 &amp; F2 · Sundays UTC</span><span class="sep">/</span>
+      <span>GT3 · Saturdays UTC</span><span class="sep">/</span>
       <span>${top ? `Championship leader · ${VGS.esc(top.name)}` : "Season 4"}</span>
     </div></div>
 
@@ -329,10 +406,10 @@ async function renderHome(league) {
             <span class="arrow">↗</span>
             <div class="big-code">GT3</div>
             <h3>Endurance Division</h3>
-            <p class="div-sub">The Saturday series, run in its own server with the same racing standard.</p>
+            <p class="div-sub">The endurance series, run in its own server with the same racing standard.</p>
             <div class="div-stats">
-              <div><b>Sat</b><span>race day</span></div>
-              <div><b>12:30</b><span>UTC start</span></div>
+              <div><b>${gt3Local ? VGS.esc(gt3Local.shortDay) : "Sat"}</b><span>${gt3Local ? "local race day" : "race day"}</span></div>
+              <div><b>${gt3Local ? VGS.esc(gt3Local.start) : "12:30"}</b><span>${gt3Local ? VGS.esc(gt3Local.zone) : "UTC"} start</span></div>
               <div><b>Endurance</b><span>division</span></div>
             </div>
           </a>
@@ -518,13 +595,18 @@ async function renderCalendar(league) {
   const teams = teamsData.teams;
   const completed = calendar.rounds.filter((round) => round.status === "completed");
   const upcoming = calendar.rounds.filter((round) => round.status === "upcoming");
+  const zone = VGS.timeZone;
+  const onUtc = !zone || zone === "UTC";
+  const zoneNote = onUtc
+    ? "All times are UTC."
+    : `Times and days are shown in your local time zone (${VGS.esc(zone)}).`;
 
   document.getElementById("app").innerHTML = `
     ${VGS.pageHero(
       "Calendar",
       "The season,<br>round by round.",
       "Season 4 of the Formula Division. Every race weekend, the laps and the winner — with the next rounds posted in Discord as soon as the league confirms them.",
-      [`${completed.length} rounds completed`, calendar.status, "All times UTC"]
+      [`${completed.length} rounds completed`, calendar.status, onUtc ? "All times UTC" : `Local time · ${zone}`]
     )}
     <div class="shell">
       <div class="status-banner">
@@ -547,7 +629,7 @@ async function renderCalendar(league) {
             <p class="section-eyebrow">Race weekends</p>
             <h2>When the lights go out.</h2>
           </div>
-          <p>All times are UTC. The league posts the exact session times and the server code in Discord before each round.</p>
+          <p>${zoneNote} The league posts the exact session times and the server code in Discord before each round.</p>
         </div>
         <div class="format-grid">${league.series.map(formatCard).join("")}</div>
         <p class="note">F1 and F2 race in the Formula Division server. GT3 races in the Endurance Division server. Qualifying and the race are run back-to-back; drivers are asked to be in the server ten minutes early.</p>
@@ -658,7 +740,7 @@ async function renderJoin(league) {
   }, 0);
 
   const seatTypes = [
-    ["Race driver", "Two main seats per team. F1 and F2 both run a Sunday race."],
+    ["Race driver", "Two main seats per team. F1 and F2 both race on the same weekend."],
     ["Reserve driver", "The seat that steps in when a main driver cannot make the grid."],
     ["Team principal", "Run the team, manage the lineup and speak for it on race day."],
     ["Team CEO", "Own the team's direction and the people around it."],
@@ -666,10 +748,21 @@ async function renderJoin(league) {
     ["Team boss", "The top seat in the team, above the day-to-day racing staff."],
   ];
 
+  const localRaceTime = (key) => {
+    const series = league.series.find((item) => item.key === key);
+    const local = series ? VGS.localRange(series.start, series.end, series.day) : null;
+    return local ? `${local.start} ${local.zone} on ${local.day}s` : null;
+  };
+  const f1Time = localRaceTime("f1");
+  const f2Time = localRaceTime("f2");
+  const gt3Time = localRaceTime("gt3");
+
   const faq = [
     ["Do I need a team to apply?", "No. Free agents are welcome. Open a post in the Team Applications forum, say you are a free agent, and the staff will match you with a team that has a seat."],
     ["Which game does VGS use?", `F1 and F2 run on ${league.game.name}. GT3 runs on ${league.gt3Game.name} in the Endurance Division server.`],
-    ["When are the races?", "F1 starts at 10:25 UTC on Sundays and F2 at 12:30 UTC. GT3 runs on Saturdays at 12:30 UTC in the Endurance Division. The exact session times are posted before every round."],
+    ["When are the races?", f1Time && f2Time && gt3Time
+      ? `F1 starts at ${f1Time} and F2 at ${f2Time}. GT3 runs at ${gt3Time} in the Endurance Division. The exact session times are posted before every round.`
+      : "F1 starts at 10:25 UTC on Sundays and F2 at 12:30 UTC. GT3 runs on Saturdays at 12:30 UTC in the Endurance Division. The exact session times are posted before every round."],
     ["Can I join mid-season?", "Applications stay open. Whether a seat is free depends on the current grid — the Team Applications forum is the place to ask."],
   ];
 
