@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:07:16+00:00",
+  "generatedAt": "2026-12-08T01:58:44+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/d4cce781855a73d54f82074620013213.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/85939ade6820f413e02c7aa22d1e99d8.png?size=64"
         }
       ],
       "reserves": [
@@ -387,7 +387,7 @@
           "number": "",
           "flag": "🇿🇦",
           "flagCode": "za",
-          "avatar": "https://cdn.discordapp.com/avatars/1568715936712892636/acea4b2a211e237aac765cb455e32499.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1568715936712892636/0dc9c0fd9abd7d3a327e781ebbb72e36.png?size=64"
         }
       ],
       "boss": [],
@@ -478,15 +478,6 @@
           "flag": "🇵🇰",
           "flagCode": "pk",
           "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/81ae6b8acfe30de24fb6e68504586ec8.png?size=64"
-        },
-        {
-          "id": "1569533039233605737",
-          "name": "Tommy",
-          "display": "Tommy | #67 | 🇵🇰",
-          "number": "67",
-          "flag": "🇵🇰",
-          "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1569533039233605737/2e32b2e765c5497f1c04de0df5835c74.png?size=64"
         }
       ],
       "reserves": []
@@ -496,7 +487,7 @@
         {
           "id": "1089804934465204254",
           "name": "AO",
-          "display": "AO | MANY THINGS | 17 | 🇬🇧",
+          "display": "AO | CEO | 17 | 🇬🇧",
           "number": "",
           "flag": "🇬🇧",
           "flagCode": "gb",
