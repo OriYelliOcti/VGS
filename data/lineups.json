@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:23:09+00:00",
+  "generatedAt": "2026-12-09T11:19:26+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/20b0d1edccbf21606ae08b2a71047bba.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/7c82b9f568fc90787ecd5abcd140c750.png?size=64"
         }
       ],
       "reserves": [
@@ -123,15 +123,6 @@
       ],
       "director": [
         {
-          "id": "1257657396717682729",
-          "name": "Kanzure",
-          "display": "Kanzure | TM | 🇮🇳",
-          "number": "",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1257657396717682729/c36eba6fa3c826dca5a8f9b31ec5ed57.png?size=64"
-        },
-        {
           "id": "1377478452424212611",
           "name": "Kanzure",
           "display": "Kanzure | TM| 🇮🇳",
@@ -139,6 +130,15 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1377478452424212611/8569adcbd36c70a7578c017bf5604ea5.png?size=64"
+        },
+        {
+          "id": "1391079299456700516",
+          "name": "Max",
+          "display": "Max | #21 | 🇲🇴",
+          "number": "21",
+          "flag": "🇲🇴",
+          "flagCode": "mo",
+          "avatar": "https://cdn.discordapp.com/avatars/1391079299456700516/2a40a5d6e4cf6f24eff768340b999ba2.png?size=64"
         }
       ],
       "boss": [],
@@ -163,6 +163,15 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
+        {
+          "id": "1528330468829958206",
+          "name": "Haroon",
+          "display": "Haroon | #21 | 🇵🇰",
+          "number": "21",
+          "flag": "🇵🇰",
+          "flagCode": "pk",
+          "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/81ae6b8acfe30de24fb6e68504586ec8.png?size=64"
         }
       ],
       "reserves": [
@@ -498,15 +507,6 @@
           "flag": "🇰🇷",
           "flagCode": "kr",
           "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_e87d59154ed14094f25030b5eb0ef729.png?size=64"
-        },
-        {
-          "id": "1528330468829958206",
-          "name": "Haroon",
-          "display": "Haroon | #21 | 🇵🇰",
-          "number": "21",
-          "flag": "🇵🇰",
-          "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/81ae6b8acfe30de24fb6e68504586ec8.png?size=64"
         }
       ],
       "reserves": []
