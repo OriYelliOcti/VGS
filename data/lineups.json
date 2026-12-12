@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:04:19+00:00",
+  "generatedAt": "2026-12-12T09:33:29+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -12,7 +12,7 @@
           "number": "",
           "flag": "🇧🇪",
           "flagCode": "be",
-          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/64d4deca00e5f35ff66fad436e553f37.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/f5e01580eac68e845729ec33dd4cc3b0.png?size=64"
         }
       ],
       "director": [],
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/64bd92b8665da0b0222da36e08748791.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/4f30af3c8bdf3607c27ba964a0ef9777.png?size=64"
         }
       ],
       "reserves": []
@@ -262,7 +262,7 @@
           "number": "",
           "flag": "🇦🇷",
           "flagCode": "ar",
-          "avatar": "https://cdn.discordapp.com/avatars/713422873196232785/895c3b9ef02491e8bbcaa42b2bda2d40.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/713422873196232785/51c36df9de4c6f2daface0990a7b1621.png?size=64"
         }
       ],
       "boss": [],
