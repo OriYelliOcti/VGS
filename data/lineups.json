@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:24:58+00:00",
+  "generatedAt": "2026-12-13T21:31:30+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/70b406d144f0a9bf1c713b1f9d6c6238.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/8ff1bbec1d54e0cc564afbb1bc758e10.png?size=64"
         }
       ],
       "reserves": []
@@ -514,7 +514,7 @@
           "number": "99",
           "flag": "🇰🇷",
           "flagCode": "kr",
-          "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_e87d59154ed14094f25030b5eb0ef729.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_caa88aa9a8aa8a16de5fce659bdd1520.png?size=64"
         }
       ],
       "reserves": []
