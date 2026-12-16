@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:33:00+00:00",
+  "generatedAt": "2026-12-16T21:03:22+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -439,7 +439,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/b0ec2eaebe8f9dfc8d7e8c7c86983cd7.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
         }
       ]
     },
@@ -591,17 +591,7 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [
-        {
-          "id": "1523813171490455592",
-          "name": "Gui",
-          "display": "Gui | #29 | 🇧🇷",
-          "number": "29",
-          "flag": "🇧🇷",
-          "flagCode": "br",
-          "avatar": "https://cdn.discordapp.com/embed/avatars/5.png"
-        }
-      ],
+      "drivers": [],
       "reserves": []
     },
     "invicta": {
@@ -654,7 +644,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/b0ec2eaebe8f9dfc8d7e8c7c86983cd7.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
         }
       ],
       "reserves": []
