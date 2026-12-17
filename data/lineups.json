@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:50:18+00:00",
+  "generatedAt": "2026-12-17T13:00:50+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -31,12 +31,12 @@
         },
         {
           "id": "1567886399011688541",
-          "name": "Gettingtoe",
-          "display": "Gettingtoe | #10 | 🇮🇳",
-          "number": "10",
+          "name": "Gettingoe",
+          "display": "Gettingoe | #39 | 🇮🇳",
+          "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/1271f0b9146f0b668b2be8884989be0a.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/9a1c316038dc75c92f90920a4ebf75be.png?size=64"
         }
       ],
       "reserves": []
