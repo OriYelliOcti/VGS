@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:00:50+00:00",
+  "generatedAt": "2026-12-17T22:03:59+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -12,7 +12,7 @@
           "number": "",
           "flag": "🇧🇪",
           "flagCode": "be",
-          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/f5e01580eac68e845729ec33dd4cc3b0.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/4c6cb20577bf31f9d533227194549d66.png?size=64"
         }
       ],
       "director": [],
@@ -32,8 +32,8 @@
         {
           "id": "1567886399011688541",
           "name": "Gettingoe",
-          "display": "Gettingoe | #39 | 🇮🇳",
-          "number": "39",
+          "display": "Gettingoe | #10 | 🇮🇳",
+          "number": "10",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/9a1c316038dc75c92f90920a4ebf75be.png?size=64"
