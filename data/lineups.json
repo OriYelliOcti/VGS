@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:10:03+00:00",
+  "generatedAt": "2026-12-19T17:02:59+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -178,7 +178,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/f1a085cca87db32356f4478f9e94a474.png?size=64"
         }
       ],
-      "director": [],
+      "director": [
+        {
+          "id": "1568715936712892636",
+          "name": "Carlos",
+          "display": "Carlos | TM | 🇿🇦",
+          "number": "",
+          "flag": "🇿🇦",
+          "flagCode": "za",
+          "avatar": "https://cdn.discordapp.com/avatars/1568715936712892636/0dc9c0fd9abd7d3a327e781ebbb72e36.png?size=64"
+        }
+      ],
       "boss": [],
       "principal": [],
       "engineer": [],
@@ -380,6 +390,15 @@
       ],
       "director": [
         {
+          "id": "1462227314585899089",
+          "name": "HaasKid",
+          "display": "HaasKid",
+          "number": "",
+          "flag": "",
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1462227314585899089/251d43b6b4842983772f21092200f75c.png?size=64"
+        },
+        {
           "id": "1568715936712892636",
           "name": "Carlos",
           "display": "Carlos | TM | 🇿🇦",
@@ -480,7 +499,7 @@
           "number": "",
           "flag": "🇲🇾",
           "flagCode": "my",
-          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/9f9733732132e60d01d206a359f4ff72.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/57400b8235eb9463ac830ed1f4467810.png?size=64"
         }
       ],
       "director": [],
