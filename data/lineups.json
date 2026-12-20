@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:57:50+00:00",
+  "generatedAt": "2026-12-20T12:14:00+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -75,7 +75,7 @@
           "number": "81",
           "flag": "🇦🇺",
           "flagCode": "au",
-          "avatar": "https://cdn.discordapp.com/avatars/1315949792634994760/dfc8ef21c1b3f926eded16f74f29de96.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1315949792634994760/aa7a52c8eb0aab890566926d4de2bbaf.png?size=64"
         },
         {
           "id": "1523813171490455592",
@@ -240,6 +240,15 @@
           "flag": "🇹🇷",
           "flagCode": "tr",
           "avatar": "https://cdn.discordapp.com/avatars/1246424485431873638/35c5b23c08ee0265ed56c97c4721cd6f.png?size=64"
+        },
+        {
+          "id": "1573973052822257725",
+          "name": "Tommy",
+          "display": "Tommy | #67 | 🇵🇰",
+          "number": "67",
+          "flag": "🇵🇰",
+          "flagCode": "pk",
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
         }
       ]
     },
@@ -299,7 +308,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/1483872903765164143/d373fe63ad1225aea594850315692f8e.png?size=64"
         }
       ],
-      "reserves": []
+      "reserves": [
+        {
+          "id": "1437459155861504012",
+          "name": "Tarra",
+          "display": "Tarra | 🇳🇱 | #11",
+          "number": "11",
+          "flag": "🇳🇱",
+          "flagCode": "nl",
+          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/70c37480e3f2571b621bf8846ebebb4e.png?size=64"
+        }
+      ]
     },
     "racing_bulls": {
       "ceo": [
@@ -485,7 +504,7 @@
           "number": "97",
           "flag": "🇳🇱",
           "flagCode": "nl",
-          "avatar": "https://cdn.discordapp.com/avatars/985476322149171221/103a9a902bf0a723a2f0e484684aa9b4.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/985476322149171221/ed3ef45a593a4b354360a554de5154cf.png?size=64"
         }
       ],
       "reserves": [
@@ -628,7 +647,17 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [],
+      "drivers": [
+        {
+          "id": "1437459155861504012",
+          "name": "Tarra",
+          "display": "Tarra | 🇳🇱 | #11",
+          "number": "11",
+          "flag": "🇳🇱",
+          "flagCode": "nl",
+          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/70c37480e3f2571b621bf8846ebebb4e.png?size=64"
+        }
+      ],
       "reserves": []
     },
     "art": {
