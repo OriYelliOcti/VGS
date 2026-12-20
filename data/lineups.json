@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:14:00+00:00",
+  "generatedAt": "2026-12-20T17:21:00+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/2c960359d1d85aeb97ac8a83a027d16d.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/e560c10cafe13943b59461539a711b25.png?size=64"
         }
       ],
       "reserves": []
@@ -102,13 +102,13 @@
     "red_bull": {
       "ceo": [
         {
-          "id": "1480505788127776819",
-          "name": "Dragon",
-          "display": "Dragon | CEO | 🇮🇳",
-          "number": "",
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | #3 | 🇮🇳",
+          "number": "3",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
         }
       ],
       "director": [
@@ -323,13 +323,13 @@
     "racing_bulls": {
       "ceo": [
         {
-          "id": "1480505788127776819",
-          "name": "Dragon",
-          "display": "Dragon | CEO | 🇮🇳",
-          "number": "",
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | #3 | 🇮🇳",
+          "number": "3",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
         }
       ],
       "director": [],
@@ -337,6 +337,15 @@
       "principal": [],
       "engineer": [],
       "drivers": [
+        {
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | #3 | 🇮🇳",
+          "number": "3",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
         {
           "id": "1355868612212293702",
           "name": "Xingchong",
@@ -607,13 +616,13 @@
     "campos": {
       "ceo": [
         {
-          "id": "1480505788127776819",
-          "name": "Dragon",
-          "display": "Dragon | CEO | 🇮🇳",
-          "number": "",
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | #3 | 🇮🇳",
+          "number": "3",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
         }
       ],
       "director": [],
