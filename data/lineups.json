@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:16:30+00:00",
+  "generatedAt": "2026-12-20T04:57:50+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,13 +36,23 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/8d5cd0d633d5e3180dd0ad7c7b28e3a4.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/2c960359d1d85aeb97ac8a83a027d16d.png?size=64"
         }
       ],
       "reserves": []
     },
     "mercedes": {
-      "ceo": [],
+      "ceo": [
+        {
+          "id": "1377389494478573660",
+          "name": "Zhou",
+          "display": "Zhou | CEO | 🇨🇳",
+          "number": "",
+          "flag": "🇨🇳",
+          "flagCode": "cn",
+          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/dd439e84e2e1d20a4956757bfd63eb56.png?size=64"
+        }
+      ],
       "director": [],
       "boss": [],
       "principal": [],
