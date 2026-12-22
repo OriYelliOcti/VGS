@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:58:42+00:00",
+  "generatedAt": "2026-12-22T23:04:46+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/20db3287dae111c99ddb00c5742d0e3e.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/fca3f1aefd44befd0eeb0dd8b7d04e22.png?size=64"
         }
       ],
       "reserves": []
@@ -505,6 +505,15 @@
           "flag": "🇳🇱",
           "flagCode": "nl",
           "avatar": "https://cdn.discordapp.com/avatars/985476322149171221/ed3ef45a593a4b354360a554de5154cf.png?size=64"
+        },
+        {
+          "id": "1528317091973693620",
+          "name": "Football",
+          "display": "Football | #idk | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/a0aadde50fc9653ffdd38b67ddc4993d.png?size=64"
         }
       ],
       "reserves": [
