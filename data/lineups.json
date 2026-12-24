@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:01:41+00:00",
+  "generatedAt": "2026-12-24T13:51:10+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/f4cd4f117539a6c5e962fdb2b4ad2dfa.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/ee0cc284478489d2752e60ddaf5c37e5.png?size=64"
         }
       ],
       "reserves": []
@@ -219,17 +219,7 @@
       ],
       "boss": [],
       "principal": [],
-      "engineer": [
-        {
-          "id": "1357877166448185356",
-          "name": "Tony Stark",
-          "display": "Tony Stark",
-          "number": "",
-          "flag": "",
-          "flagCode": "",
-          "avatar": "https://cdn.discordapp.com/avatars/1357877166448185356/349007576ea2a5ff4792e6e8387c4bb8.png?size=64"
-        }
-      ],
+      "engineer": [],
       "drivers": [
         {
           "id": "844172008706670593",
@@ -505,7 +495,7 @@
           "number": "12",
           "flag": "🇵🇭",
           "flagCode": "ph",
-          "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/69c5b4dcc7d00c4be29160a4d7272c2e.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/4fdc9637c8baace2aeb794f139702e2c.png?size=64"
         },
         {
           "id": "985476322149171221",
@@ -547,7 +537,7 @@
           "number": "",
           "flag": "🇲🇾",
           "flagCode": "my",
-          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/57400b8235eb9463ac830ed1f4467810.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/c30d96cf0b6a01df1925970a0421da6b.png?size=64"
         }
       ],
       "director": [],
@@ -574,7 +564,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_caa88aa9a8aa8a16de5fce659bdd1520.png?size=64"
         }
       ],
-      "reserves": []
+      "reserves": [
+        {
+          "id": "1230575271208550503",
+          "name": "Thatonejordinian",
+          "display": "Thatonejordinian",
+          "number": "",
+          "flag": "",
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1230575271208550503/d8ac7ca425dfd6c3681b4529182651b3.png?size=64"
+        }
+      ]
     },
     "cadillac": {
       "ceo": [
@@ -609,7 +609,7 @@
           "number": "7",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1302285700045213718/6f0e22077efd3afd581c4e44a3b5c47f.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1302285700045213718/d5fe19cf3b5fb5da1d8d754551b5adc4.png?size=64"
         }
       ],
       "reserves": []
@@ -620,17 +620,7 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [
-        {
-          "id": "1462368395084435558",
-          "name": "iamthersbdg",
-          "display": "iamthersbdg",
-          "number": "",
-          "flag": "",
-          "flagCode": "",
-          "avatar": "https://cdn.discordapp.com/avatars/1462368395084435558/414b594c970cb8965166ffd727f737ba.png?size=64"
-        }
-      ],
+      "drivers": [],
       "reserves": []
     },
     "campos": {
