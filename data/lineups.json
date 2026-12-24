@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:51:10+00:00",
+  "generatedAt": "2026-12-24T22:52:50+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -12,7 +12,7 @@
           "number": "",
           "flag": "🇧🇪",
           "flagCode": "be",
-          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/4c6cb20577bf31f9d533227194549d66.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/f063281cb954bfb5366c564181cbaec1.png?size=64"
         }
       ],
       "director": [],
@@ -27,7 +27,7 @@
           "number": "14",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1142105003876679842/cdb0eff8336cb511f55ba4cd628395bd.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1142105003876679842/a7a8e0efdf5b91acfe402405a031f806.png?size=64"
         },
         {
           "id": "1567886399011688541",
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/ee0cc284478489d2752e60ddaf5c37e5.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/d947d8f2812dbf5f0e6d0090cec6ded0.png?size=64"
         }
       ],
       "reserves": []
@@ -170,7 +170,7 @@
           "number": "21",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/81ae6b8acfe30de24fb6e68504586ec8.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1528330468829958206/582106dc055338be6252ac46231ca930.png?size=64"
         }
       ],
       "reserves": [
@@ -266,7 +266,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
         }
       ]
     },
@@ -334,7 +334,7 @@
           "number": "11",
           "flag": "🇳🇱",
           "flagCode": "nl",
-          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/70c37480e3f2571b621bf8846ebebb4e.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/2e3b825964092dda9e30a4a2a85a29b1.png?size=64"
         }
       ]
     },
@@ -477,7 +477,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
         }
       ]
     },
@@ -537,7 +537,7 @@
           "number": "",
           "flag": "🇲🇾",
           "flagCode": "my",
-          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/c30d96cf0b6a01df1925970a0421da6b.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/05650f6eecc0df6ed2d8747859ff0dc4.png?size=64"
         }
       ],
       "director": [],
@@ -585,7 +585,7 @@
           "number": "",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/78b6f00f40b6ac4b088b395ad71eea03.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/8f14fa292db0eb2ccf354f145923d7d6.png?size=64"
         }
       ],
       "director": [],
@@ -604,8 +604,8 @@
         },
         {
           "id": "1302285700045213718",
-          "name": "JustCool",
-          "display": "JustCool | #7 | 🇮🇳",
+          "name": "JC",
+          "display": "JC | #7 | 🇮🇳",
           "number": "7",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -674,7 +674,7 @@
           "number": "11",
           "flag": "🇳🇱",
           "flagCode": "nl",
-          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/70c37480e3f2571b621bf8846ebebb4e.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1437459155861504012/2e3b825964092dda9e30a4a2a85a29b1.png?size=64"
         }
       ],
       "reserves": []
@@ -711,7 +711,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/25819bf0d99e475bcb6a3af93cdc805d.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
         }
       ],
       "reserves": []
@@ -725,7 +725,7 @@
           "number": "",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/78b6f00f40b6ac4b088b395ad71eea03.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/8f14fa292db0eb2ccf354f145923d7d6.png?size=64"
         }
       ],
       "director": [],
@@ -740,7 +740,7 @@
           "number": "",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/78b6f00f40b6ac4b088b395ad71eea03.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1089804934465204254/8f14fa292db0eb2ccf354f145923d7d6.png?size=64"
         }
       ],
       "reserves": []
