@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:44:59+00:00",
+  "generatedAt": "2026-12-25T22:53:14+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/d947d8f2812dbf5f0e6d0090cec6ded0.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/b96e8e05d6393f18c0aa4d2e1163023f.png?size=64"
         }
       ],
       "reserves": []
@@ -59,11 +59,11 @@
       "engineer": [
         {
           "id": "1306653271569727641",
-          "name": "Heeyomi09",
-          "display": "Heeyomi09",
+          "name": "Heeyomi",
+          "display": "Heeyomi | Engineer | 🇰🇷",
           "number": "",
-          "flag": "",
-          "flagCode": "",
+          "flag": "🇰🇷",
+          "flagCode": "kr",
           "avatar": "https://cdn.discordapp.com/avatars/1306653271569727641/e55a4d92d6d6f1934566ef10c853da96.png?size=64"
         }
       ],
@@ -109,15 +109,6 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
-        },
-        {
-          "id": "1480505788127776819",
-          "name": "Dragon",
-          "display": "Dragon | Owner | 🇮🇳",
-          "number": "",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "director": [
@@ -182,15 +173,6 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/917035855254814721/5f4c45ab75e2069b4b85a94408e29e32.png?size=64"
-        },
-        {
-          "id": "1480505788127776819",
-          "name": "Dragon",
-          "display": "Dragon | Owner | 🇮🇳",
-          "number": "",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ]
     },
@@ -354,6 +336,15 @@
           "flag": "🇲🇾",
           "flagCode": "my",
           "avatar": "https://cdn.discordapp.com/embed/avatars/2.png"
+        },
+        {
+          "id": "1440319450946469940",
+          "name": "Anti",
+          "display": "Anti | #33 | 🇩🇪",
+          "number": "33",
+          "flag": "🇩🇪",
+          "flagCode": "de",
+          "avatar": "https://cdn.discordapp.com/avatars/1440319450946469940/f955331dd09cee512d72a117bc622305.png?size=64"
         }
       ],
       "reserves": []
