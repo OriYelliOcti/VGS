@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:52:50+00:00",
+  "generatedAt": "2026-12-25T13:44:59+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -50,7 +50,7 @@
           "number": "",
           "flag": "🇨🇳",
           "flagCode": "cn",
-          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/649b833aa4326d834a563afca443ea41.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/0a9ebe0f6ce7cdd4342fec7737da9a73.png?size=64"
         }
       ],
       "director": [],
@@ -104,8 +104,8 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | #3 | 🇮🇳",
-          "number": "3",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
@@ -157,8 +157,8 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | #3 | 🇮🇳",
-          "number": "3",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
@@ -238,27 +238,9 @@
           "flag": "🇮🇩",
           "flagCode": "id",
           "avatar": "https://cdn.discordapp.com/avatars/940502252488130561/e856f1b4159ab2433a6ffbc0d184c4be.png?size=64"
-        },
-        {
-          "id": "1246424485431873638",
-          "name": "Altin",
-          "display": "Altin | #17 | 🇹🇷",
-          "number": "17",
-          "flag": "🇹🇷",
-          "flagCode": "tr",
-          "avatar": "https://cdn.discordapp.com/avatars/1246424485431873638/35c5b23c08ee0265ed56c97c4721cd6f.png?size=64"
         }
       ],
       "reserves": [
-        {
-          "id": "1246424485431873638",
-          "name": "Altin",
-          "display": "Altin | #17 | 🇹🇷",
-          "number": "17",
-          "flag": "🇹🇷",
-          "flagCode": "tr",
-          "avatar": "https://cdn.discordapp.com/avatars/1246424485431873638/35c5b23c08ee0265ed56c97c4721cd6f.png?size=64"
-        },
         {
           "id": "1573973052822257725",
           "name": "Tommy",
@@ -330,7 +312,7 @@
         {
           "id": "1437459155861504012",
           "name": "Tarra",
-          "display": "Tarra | 🇳🇱 | #11",
+          "display": "Tarra | #11 | 🇳🇱",
           "number": "11",
           "flag": "🇳🇱",
           "flagCode": "nl",
@@ -343,8 +325,8 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | #3 | 🇮🇳",
-          "number": "3",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
@@ -358,8 +340,8 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | #3 | 🇮🇳",
-          "number": "3",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
@@ -421,10 +403,10 @@
         {
           "id": "1462227314585899089",
           "name": "HaasKid",
-          "display": "HaasKid",
+          "display": "HaasKid | TM | 🇦🇱",
           "number": "",
-          "flag": "",
-          "flagCode": "",
+          "flag": "🇦🇱",
+          "flagCode": "al",
           "avatar": "https://cdn.discordapp.com/avatars/1462227314585899089/251d43b6b4842983772f21092200f75c.png?size=64"
         },
         {
@@ -461,15 +443,6 @@
         }
       ],
       "reserves": [
-        {
-          "id": "1246424485431873638",
-          "name": "Altin",
-          "display": "Altin | #17 | 🇹🇷",
-          "number": "17",
-          "flag": "🇹🇷",
-          "flagCode": "tr",
-          "avatar": "https://cdn.discordapp.com/avatars/1246424485431873638/35c5b23c08ee0265ed56c97c4721cd6f.png?size=64"
-        },
         {
           "id": "1573973052822257725",
           "name": "Tommy",
@@ -509,8 +482,8 @@
         {
           "id": "1528317091973693620",
           "name": "Football",
-          "display": "Football | #idk | 🇮🇳",
-          "number": "",
+          "display": "Football | #73 | 🇮🇳",
+          "number": "73",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/a0aadde50fc9653ffdd38b67ddc4993d.png?size=64"
@@ -567,11 +540,11 @@
       "reserves": [
         {
           "id": "1230575271208550503",
-          "name": "Thatonejordinian",
-          "display": "Thatonejordinian",
-          "number": "",
-          "flag": "",
-          "flagCode": "",
+          "name": "Jordan",
+          "display": "Jordan | #65 | 🇯🇴",
+          "number": "65",
+          "flag": "🇯🇴",
+          "flagCode": "jo",
           "avatar": "https://cdn.discordapp.com/avatars/1230575271208550503/d8ac7ca425dfd6c3681b4529182651b3.png?size=64"
         }
       ]
@@ -628,8 +601,8 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | #3 | 🇮🇳",
-          "number": "3",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
@@ -639,7 +612,17 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [],
+      "drivers": [
+        {
+          "id": "1462368395084435558",
+          "name": "Gray",
+          "display": "Gray | #13 | 🇮🇳",
+          "number": "13",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1462368395084435558/0a3bcce6a15b8e562514666c2c92746b.png?size=64"
+        }
+      ],
       "reserves": []
     },
     "mp": {
@@ -670,7 +653,7 @@
         {
           "id": "1437459155861504012",
           "name": "Tarra",
-          "display": "Tarra | 🇳🇱 | #11",
+          "display": "Tarra | #11 | 🇳🇱",
           "number": "11",
           "flag": "🇳🇱",
           "flagCode": "nl",
@@ -694,7 +677,17 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [],
+      "drivers": [
+        {
+          "id": "1230575271208550503",
+          "name": "Jordan",
+          "display": "Jordan | #65 | 🇯🇴",
+          "number": "65",
+          "flag": "🇯🇴",
+          "flagCode": "jo",
+          "avatar": "https://cdn.discordapp.com/avatars/1230575271208550503/d8ac7ca425dfd6c3681b4529182651b3.png?size=64"
+        }
+      ],
       "reserves": []
     },
     "hitech": {
