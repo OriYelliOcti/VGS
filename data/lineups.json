@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:59:57+00:00",
+  "generatedAt": "2026-12-26T21:48:49+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -7,12 +7,12 @@
       "ceo": [
         {
           "id": "1224783002094014546",
-          "name": "Stoff",
-          "display": "Stoff | CEO | 🇧🇪",
+          "name": "Stoff - GL99's worker",
+          "display": "Stoff - GL99's worker",
           "number": "",
-          "flag": "🇧🇪",
-          "flagCode": "be",
-          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/f063281cb954bfb5366c564181cbaec1.png?size=64"
+          "flag": "",
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1224783002094014546/3a137f7b22927aa12b0ede57a54106c9.png?size=64"
         }
       ],
       "director": [],
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/b96e8e05d6393f18c0aa4d2e1163023f.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/3b1a9bd590d26c22867b0644889dca76.png?size=64"
         }
       ],
       "reserves": []
@@ -225,8 +225,8 @@
         {
           "id": "844172008706670593",
           "name": "Kyo",
-          "display": "Kyo | #10 | 🇮🇶",
-          "number": "10",
+          "display": "Kyo | #23 | 🇮🇶",
+          "number": "23",
           "flag": "🇮🇶",
           "flagCode": "iq",
           "avatar": "https://cdn.discordapp.com/avatars/844172008706670593/befc07a19ae77cdf30e6c7dd483d71f6.png?size=64"
@@ -249,7 +249,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/9b22d1f6ff1a558cfcee1a57e4c0585f.png?size=64"
         }
       ]
     },
@@ -386,6 +386,15 @@
       "engineer": [],
       "drivers": [
         {
+          "id": "967780943899275275",
+          "name": "Oof",
+          "display": "Oof | #12 | 🇵🇭",
+          "number": "12",
+          "flag": "🇵🇭",
+          "flagCode": "ph",
+          "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/4fdc9637c8baace2aeb794f139702e2c.png?size=64"
+        },
+        {
           "id": "1518342751492771994",
           "name": "Illia",
           "display": "Illia | #25 | 🇺🇦",
@@ -460,7 +469,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/9b22d1f6ff1a558cfcee1a57e4c0585f.png?size=64"
         }
       ]
     },
@@ -471,15 +480,6 @@
       "principal": [],
       "engineer": [],
       "drivers": [
-        {
-          "id": "967780943899275275",
-          "name": "Oof",
-          "display": "Oof | #12 | 🇵🇭",
-          "number": "12",
-          "flag": "🇵🇭",
-          "flagCode": "ph",
-          "avatar": "https://cdn.discordapp.com/avatars/967780943899275275/4fdc9637c8baace2aeb794f139702e2c.png?size=64"
-        },
         {
           "id": "985476322149171221",
           "name": "Vini",
@@ -536,9 +536,7 @@
           "flag": "🇰🇷",
           "flagCode": "kr",
           "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_caa88aa9a8aa8a16de5fce659bdd1520.png?size=64"
-        }
-      ],
-      "reserves": [
+        },
         {
           "id": "1230575271208550503",
           "name": "Jordan",
@@ -548,7 +546,8 @@
           "flagCode": "jo",
           "avatar": "https://cdn.discordapp.com/avatars/1230575271208550503/d8ac7ca425dfd6c3681b4529182651b3.png?size=64"
         }
-      ]
+      ],
+      "reserves": []
     },
     "cadillac": {
       "ceo": [
@@ -714,7 +713,7 @@
           "number": "67",
           "flag": "🇵🇰",
           "flagCode": "pk",
-          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/05265cdd641b3318bf01693e800ba202.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1573973052822257725/9b22d1f6ff1a558cfcee1a57e4c0585f.png?size=64"
         }
       ],
       "reserves": []
