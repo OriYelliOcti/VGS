@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T22:53:14+00:00",
+  "generatedAt": "2026-12-26T05:51:26+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -53,7 +53,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/0a9ebe0f6ce7cdd4342fec7737da9a73.png?size=64"
         }
       ],
-      "director": [],
+      "director": [
+        {
+          "id": "1444633078730326030",
+          "name": "Kelvin",
+          "display": "Kelvin | TM | 🇨🇭",
+          "number": "",
+          "flag": "🇨🇭",
+          "flagCode": "ch",
+          "avatar": "https://cdn.discordapp.com/avatars/1444633078730326030/29de9a5495e62f3646c5d6e7993da460.png?size=64"
+        }
+      ],
       "boss": [],
       "principal": [],
       "engineer": [
@@ -597,6 +607,15 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | Owner | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "director": [],
