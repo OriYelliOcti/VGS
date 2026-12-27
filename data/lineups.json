@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:42:58+00:00",
+  "generatedAt": "2026-12-27T13:14:19+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/943ac79512caaa3080d46d632b430513.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/0543a1964967754ee121216b3c4f1cc7.png?size=64"
         }
       ],
       "reserves": []
@@ -132,6 +132,15 @@
       ],
       "director": [
         {
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
+        {
           "id": "1377478452424212611",
           "name": "Kanzure",
           "display": "Kanzure | TM| 🇮🇳",
@@ -148,6 +157,15 @@
           "flag": "🇲🇴",
           "flagCode": "mo",
           "avatar": "https://cdn.discordapp.com/avatars/1391079299456700516/2a40a5d6e4cf6f24eff768340b999ba2.png?size=64"
+        },
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | Owner | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
       "boss": [],
@@ -333,7 +351,17 @@
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
         }
       ],
-      "director": [],
+      "director": [
+        {
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        }
+      ],
       "boss": [],
       "principal": [],
       "engineer": [],
@@ -496,7 +524,7 @@
           "number": "73",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/a0aadde50fc9653ffdd38b67ddc4993d.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/f26e18d169516a453406d40ef3d94161.png?size=64"
         }
       ],
       "reserves": [
@@ -617,7 +645,26 @@
           "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
         }
       ],
-      "director": [],
+      "director": [
+        {
+          "id": "1193099281121427530",
+          "name": "Nami",
+          "display": "Nami | CEO | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
+        {
+          "id": "1480505788127776819",
+          "name": "Dragon",
+          "display": "Dragon | Owner | 🇮🇳",
+          "number": "",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1480505788127776819/751217612f88c7ddf1774e84c4fa9f09.png?size=64"
+        }
+      ],
       "boss": [],
       "principal": [],
       "engineer": [],
