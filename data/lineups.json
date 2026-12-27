@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:14:19+00:00",
+  "generatedAt": "2026-12-27T22:15:15+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -139,6 +139,15 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1193099281121427530/44b78b2fc8c0bf456dd7f88cab8f2bdd.png?size=64"
+        },
+        {
+          "id": "1257657396717682729",
+          "name": "Kanzure",
+          "display": "Kanzure | #3 | 🇮🇳",
+          "number": "3",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1257657396717682729/91b5bec45a26fb8deb916cbb5ffe98e2.png?size=64"
         },
         {
           "id": "1377478452424212611",
@@ -524,7 +533,7 @@
           "number": "73",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/f26e18d169516a453406d40ef3d94161.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1528317091973693620/a79c235633dcfdf2df8939e8e88efffe.png?size=64"
         }
       ],
       "reserves": [
@@ -563,7 +572,7 @@
           "number": "99",
           "flag": "🇰🇷",
           "flagCode": "kr",
-          "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/a_caa88aa9a8aa8a16de5fce659bdd1520.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/972070626040872980/25673ae0680699451d8f020f305b2354.png?size=64"
         },
         {
           "id": "1230575271208550503",
@@ -621,7 +630,17 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [],
+      "drivers": [
+        {
+          "id": "1512066334391926826",
+          "name": "Zacky",
+          "display": "Zacky | #46 | 🇲🇾",
+          "number": "46",
+          "flag": "🇲🇾",
+          "flagCode": "my",
+          "avatar": "https://cdn.discordapp.com/avatars/1512066334391926826/151b04eca45f2a32cb357f7e02f35cb7.png?size=64"
+        }
+      ],
       "reserves": []
     },
     "campos": {
