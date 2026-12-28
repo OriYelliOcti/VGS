@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:15:15+00:00",
+  "generatedAt": "2026-12-28T06:28:28+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -687,17 +687,7 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [
-        {
-          "id": "1462368395084435558",
-          "name": "Gray",
-          "display": "Gray | #13 | 🇮🇳",
-          "number": "13",
-          "flag": "🇮🇳",
-          "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1462368395084435558/0a3bcce6a15b8e562514666c2c92746b.png?size=64"
-        }
-      ],
+      "drivers": [],
       "reserves": []
     },
     "mp": {
