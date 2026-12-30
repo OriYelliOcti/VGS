@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T06:22:54+00:00",
+  "generatedAt": "2026-12-30T19:30:01+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -36,7 +36,7 @@
           "number": "39",
           "flag": "🇮🇳",
           "flagCode": "in",
-          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/053ac2ad8b039f1a5fcd5124b232802a.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/45165cba5c21124c05f37454433309df.png?size=64"
         }
       ],
       "reserves": []
@@ -114,7 +114,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -134,7 +134,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -194,7 +194,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -353,7 +353,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -364,7 +364,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -378,7 +378,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -604,6 +604,15 @@
       "engineer": [],
       "drivers": [
         {
+          "id": "1033809952814420059",
+          "name": "Mirinda",
+          "display": "Mirinda | #34 | 🇧🇭",
+          "number": "34",
+          "flag": "🇧🇭",
+          "flagCode": "bh",
+          "avatar": "https://cdn.discordapp.com/avatars/1033809952814420059/bbea932987deabb7251e9e54d05a6dec.png?size=64"
+        },
+        {
           "id": "1302285700045213718",
           "name": "JC",
           "display": "JC | #7 | 🇮🇳",
@@ -639,7 +648,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
@@ -659,7 +668,7 @@
         {
           "id": "1193099281121427530",
           "name": "Nami",
-          "display": "Nami | CEO | 🇮🇳",
+          "display": "Nami | Owner & CEO | 🇮🇳",
           "number": "",
           "flag": "🇮🇳",
           "flagCode": "in",
