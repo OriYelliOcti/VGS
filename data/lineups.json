@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:18:29+00:00",
+  "generatedAt": "2026-12-31T19:49:58+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -27,7 +27,7 @@
           "number": "14",
           "flag": "🇬🇧",
           "flagCode": "gb",
-          "avatar": "https://cdn.discordapp.com/avatars/1142105003876679842/a7a8e0efdf5b91acfe402405a031f806.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1142105003876679842/e8303ea7333534ae73bd5961245a7a45.png?size=64"
         },
         {
           "id": "1567886399011688541",
@@ -165,7 +165,7 @@
           "number": "21",
           "flag": "🇲🇴",
           "flagCode": "mo",
-          "avatar": "https://cdn.discordapp.com/avatars/1391079299456700516/2a40a5d6e4cf6f24eff768340b999ba2.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1391079299456700516/449b7f2870156d61b49d8a931d616da6.png?size=64"
         },
         {
           "id": "1480505788127776819",
@@ -517,15 +517,6 @@
       "principal": [],
       "engineer": [],
       "drivers": [
-        {
-          "id": "985476322149171221",
-          "name": "Vini",
-          "display": "Vini | #97 | 🇳🇱",
-          "number": "97",
-          "flag": "🇳🇱",
-          "flagCode": "nl",
-          "avatar": "https://cdn.discordapp.com/avatars/985476322149171221/ed3ef45a593a4b354360a554de5154cf.png?size=64"
-        },
         {
           "id": "1528317091973693620",
           "name": "Football",
