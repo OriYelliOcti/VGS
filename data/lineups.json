@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:51:51+00:00",
+  "generatedAt": "2027-01-01T19:50:48+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -37,6 +37,15 @@
           "flag": "🇮🇳",
           "flagCode": "in",
           "avatar": "https://cdn.discordapp.com/avatars/1567886399011688541/45165cba5c21124c05f37454433309df.png?size=64"
+        },
+        {
+          "id": "1588496607547232268",
+          "name": "Gettingoe",
+          "display": "Gettingoe | #39 | 🇮🇳",
+          "number": "39",
+          "flag": "🇮🇳",
+          "flagCode": "in",
+          "avatar": "https://cdn.discordapp.com/avatars/1588496607547232268/60fd01bd283a245d503664f2e9985ee9.png?size=64"
         }
       ],
       "reserves": []
@@ -231,7 +240,7 @@
           "number": "",
           "flag": "🇿🇦",
           "flagCode": "za",
-          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/04e1bce4373bde3e8f54a59e5484de01.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/0a74f6aec8c64aadd21c255ff9d60a7f.png?size=64"
         }
       ],
       "director": [
@@ -400,7 +409,7 @@
           "number": "33",
           "flag": "🇩🇪",
           "flagCode": "de",
-          "avatar": "https://cdn.discordapp.com/avatars/1440319450946469940/17d522545c3e4ff1eba2ae07211f8f52.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1440319450946469940/f955331dd09cee512d72a117bc622305.png?size=64"
         }
       ],
       "reserves": []
@@ -452,7 +461,7 @@
           "number": "",
           "flag": "🇿🇦",
           "flagCode": "za",
-          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/04e1bce4373bde3e8f54a59e5484de01.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1250855857802051641/0a74f6aec8c64aadd21c255ff9d60a7f.png?size=64"
         }
       ],
       "director": [
@@ -548,7 +557,7 @@
           "number": "",
           "flag": "🇲🇾",
           "flagCode": "my",
-          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/05650f6eecc0df6ed2d8747859ff0dc4.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1532358275280928842/db22357652f60af3068b9166f8aa22b2.png?size=64"
         }
       ],
       "director": [],
