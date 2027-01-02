@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:09:24+00:00",
+  "generatedAt": "2027-01-02T13:41:49+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -708,11 +708,11 @@
       "drivers": [
         {
           "id": "1477503306212573211",
-          "name": "jj26_m",
-          "display": "jj26_m",
-          "number": "",
-          "flag": "",
-          "flagCode": "",
+          "name": "JJ",
+          "display": "JJ | #26 | 🇨🇷",
+          "number": "26",
+          "flag": "🇨🇷",
+          "flagCode": "cr",
           "avatar": "https://cdn.discordapp.com/avatars/1477503306212573211/5fca31fcbff5da904c92e0c10750becd.png?size=64"
         }
       ],
