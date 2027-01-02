@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:50:48+00:00",
+  "generatedAt": "2027-01-02T06:09:24+00:00",
   "source": "discord-roles",
   "guildId": "1480043733901770802",
   "teams": {
@@ -59,7 +59,7 @@
           "number": "",
           "flag": "🇨🇳",
           "flagCode": "cn",
-          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/0a9ebe0f6ce7cdd4342fec7737da9a73.png?size=64"
+          "avatar": "https://cdn.discordapp.com/avatars/1377389494478573660/8f0d1de43eed54e2860dd38f85c27832.png?size=64"
         }
       ],
       "director": [
@@ -705,7 +705,17 @@
       "boss": [],
       "principal": [],
       "engineer": [],
-      "drivers": [],
+      "drivers": [
+        {
+          "id": "1477503306212573211",
+          "name": "jj26_m",
+          "display": "jj26_m",
+          "number": "",
+          "flag": "",
+          "flagCode": "",
+          "avatar": "https://cdn.discordapp.com/avatars/1477503306212573211/5fca31fcbff5da904c92e0c10750becd.png?size=64"
+        }
+      ],
       "reserves": []
     },
     "trident": {
